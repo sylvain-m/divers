@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "name": "sequences_uav_drone",
   "metadata": {
-    "export_date": "2026-11-29T10:55:08.683439"
+    "export_date": "2026-11-30T12:10:11.523990"
   },
   "features": [
     {
@@ -5303,6 +5303,206 @@
     {
       "type": "Feature",
       "properties": {
+        "id": "dc793188-3919-4707-a968-7b31c03a931c",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.702827139,
+        "bbox.ymin": 48.560835222,
+        "bbox.xmax": 7.702827139,
+        "bbox.ymax": 48.560835222,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:01:20.991Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:34:08",
+        "license": "etalab-2.0",
+        "original_file:size": 14283579,
+        "original_file:name": "DJI_0060.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 103,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/dc/79/31/88/3919-4707-a968-7b31c03a931c.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/dc/79/31/88/3919-4707-a968-7b31c03a931c/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/dc/79/31/88/3919-4707-a968-7b31c03a931c/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.702827139,
+          48.560835222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "a74a2e66-9ca4-42c1-b8cb-cb7d4d9647ac",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.703076222,
+        "bbox.ymin": 48.56077425,
+        "bbox.xmax": 7.703076222,
+        "bbox.ymax": 48.56077425,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:01:25.869Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:36:17",
+        "license": "etalab-2.0",
+        "original_file:size": 12256564,
+        "original_file:name": "DJI_0061.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 127,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/a7/4a/2e/66/9ca4-42c1-b8cb-cb7d4d9647ac.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/a7/4a/2e/66/9ca4-42c1-b8cb-cb7d4d9647ac/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/a7/4a/2e/66/9ca4-42c1-b8cb-cb7d4d9647ac/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.703076222,
+          48.56077425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "id": "249c0ad8-f454-4260-aef1-1d01ae5c6a6f",
         "stac_extensions": [
           "https://stac-extensions.github.io/view/v1.0.0/schema.json",
@@ -5996,6 +6196,2006 @@
         "coordinates": [
           7.704142139,
           48.557018417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "5e600987-e75d-4363-a7b5-8661dffd21ba",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.703247611,
+        "bbox.ymin": 48.560641778,
+        "bbox.xmax": 7.703247611,
+        "bbox.ymax": 48.560641778,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:01:31.469Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:38:10",
+        "license": "etalab-2.0",
+        "original_file:size": 13528118,
+        "original_file:name": "DJI_0062.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 67,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/5e/60/09/87/e75d-4363-a7b5-8661dffd21ba.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/5e/60/09/87/e75d-4363-a7b5-8661dffd21ba/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/5e/60/09/87/e75d-4363-a7b5-8661dffd21ba/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.703247611,
+          48.560641778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "b5d90607-3aa7-43cf-981c-28e37c3bb92d",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.703458472,
+        "bbox.ymin": 48.560730528,
+        "bbox.xmax": 7.703458472,
+        "bbox.ymax": 48.560730528,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:01:35.700Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:41:54",
+        "license": "etalab-2.0",
+        "original_file:size": 13092327,
+        "original_file:name": "DJI_0063.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 117,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/b5/d9/06/07/3aa7-43cf-981c-28e37c3bb92d.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/b5/d9/06/07/3aa7-43cf-981c-28e37c3bb92d/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/b5/d9/06/07/3aa7-43cf-981c-28e37c3bb92d/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.703458472,
+          48.560730528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "a50bad9d-2e4d-477b-b95a-1b6332499660",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.703101639,
+        "bbox.ymin": 48.560973028,
+        "bbox.xmax": 7.703101639,
+        "bbox.ymax": 48.560973028,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:01:12.586Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:32:10",
+        "license": "etalab-2.0",
+        "original_file:size": 11537846,
+        "original_file:name": "DJI_0059.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 243,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/a5/0b/ad/9d/2e4d-477b-b95a-1b6332499660.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/a5/0b/ad/9d/2e4d-477b-b95a-1b6332499660/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/a5/0b/ad/9d/2e4d-477b-b95a-1b6332499660/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.703101639,
+          48.560973028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "3de11e00-3f4b-4377-87cd-42baa24df271",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.703354556,
+        "bbox.ymin": 48.560905861,
+        "bbox.xmax": 7.703354556,
+        "bbox.ymax": 48.560905861,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:01:06.453Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:30:21",
+        "license": "etalab-2.0",
+        "original_file:size": 16256239,
+        "original_file:name": "DJI_0058.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 284,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/3d/e1/1e/00/3f4b-4377-87cd-42baa24df271.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/3d/e1/1e/00/3f4b-4377-87cd-42baa24df271/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/3d/e1/1e/00/3f4b-4377-87cd-42baa24df271/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.703354556,
+          48.560905861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "44fcc350-3beb-45e0-a5c3-646989f17094",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.70357825,
+        "bbox.ymin": 48.560971083,
+        "bbox.xmax": 7.70357825,
+        "bbox.ymax": 48.560971083,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:01:51.302Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:55:50",
+        "license": "etalab-2.0",
+        "original_file:size": 17700528,
+        "original_file:name": "DJI_0069.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 43,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/44/fc/c3/50/3beb-45e0-a5c3-646989f17094.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/44/fc/c3/50/3beb-45e0-a5c3-646989f17094/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/44/fc/c3/50/3beb-45e0-a5c3-646989f17094/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.70357825,
+          48.560971083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "eefb58eb-1b80-4f83-9a4d-1aaabfe37077",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.703703833,
+        "bbox.ymin": 48.560600917,
+        "bbox.xmax": 7.703703833,
+        "bbox.ymax": 48.560600917,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:01:41.359Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:43:45",
+        "license": "etalab-2.0",
+        "original_file:size": 13602975,
+        "original_file:name": "DJI_0064.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 92,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/ee/fb/58/eb/1b80-4f83-9a4d-1aaabfe37077.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/ee/fb/58/eb/1b80-4f83-9a4d-1aaabfe37077/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/ee/fb/58/eb/1b80-4f83-9a4d-1aaabfe37077/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.703703833,
+          48.560600917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "6e148c2c-b7a8-4898-8951-c6340a1d23be",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.704201472,
+        "bbox.ymin": 48.560576306,
+        "bbox.xmax": 7.704201472,
+        "bbox.ymax": 48.560576306,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:01:45.642Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:47:38",
+        "license": "etalab-2.0",
+        "original_file:size": 12366343,
+        "original_file:name": "DJI_0065.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 302,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/6e/14/8c/2c/b7a8-4898-8951-c6340a1d23be.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/6e/14/8c/2c/b7a8-4898-8951-c6340a1d23be/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/6e/14/8c/2c/b7a8-4898-8951-c6340a1d23be/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.704201472,
+          48.560576306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "1bd87c32-fb2c-47d8-acfe-7c54f911540b",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.703798861,
+        "bbox.ymin": 48.561409778,
+        "bbox.xmax": 7.703798861,
+        "bbox.ymax": 48.561409778,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:00:23.287Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:20:22",
+        "license": "etalab-2.0",
+        "original_file:size": 14230350,
+        "original_file:name": "DJI_0054.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 242,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/1b/d8/7c/32/fb2c-47d8-acfe-7c54f911540b.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/1b/d8/7c/32/fb2c-47d8-acfe-7c54f911540b/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/1b/d8/7c/32/fb2c-47d8-acfe-7c54f911540b/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.703798861,
+          48.561409778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "4ca8fa76-a09a-4206-9015-1a319405df62",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.70360425,
+        "bbox.ymin": 48.561310167,
+        "bbox.xmax": 7.70360425,
+        "bbox.ymax": 48.561310167,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:00:40.271Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:22:15",
+        "license": "etalab-2.0",
+        "original_file:size": 17464681,
+        "original_file:name": "DJI_0055.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 250,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/4c/a8/fa/76/a09a-4206-9015-1a319405df62.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/4c/a8/fa/76/a09a-4206-9015-1a319405df62/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/4c/a8/fa/76/a09a-4206-9015-1a319405df62/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.70360425,
+          48.561310167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "900f7898-ce0b-4e17-beef-5249bb5731d0",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.703794222,
+        "bbox.ymin": 48.561197861,
+        "bbox.xmax": 7.703794222,
+        "bbox.ymax": 48.561197861,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:01:59.721Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:57:35",
+        "license": "etalab-2.0",
+        "original_file:size": 18525647,
+        "original_file:name": "DJI_0070.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 43,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/90/0f/78/98/ce0b-4e17-beef-5249bb5731d0.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/90/0f/78/98/ce0b-4e17-beef-5249bb5731d0/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/90/0f/78/98/ce0b-4e17-beef-5249bb5731d0/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.703794222,
+          48.561197861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "93467b58-5aff-4fb5-87d1-ede04f150c66",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.703341167,
+        "bbox.ymin": 48.561214972,
+        "bbox.xmax": 7.703341167,
+        "bbox.ymax": 48.561214972,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:00:46.344Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:24:03",
+        "license": "etalab-2.0",
+        "original_file:size": 15030837,
+        "original_file:name": "DJI_0056.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 118,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/93/46/7b/58/5aff-4fb5-87d1-ede04f150c66.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/93/46/7b/58/5aff-4fb5-87d1-ede04f150c66/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/93/46/7b/58/5aff-4fb5-87d1-ede04f150c66/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.703341167,
+          48.561214972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ee559add-3c97-4120-813f-727e4cfaccb9",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.70349525,
+        "bbox.ymin": 48.561131306,
+        "bbox.xmax": 7.70349525,
+        "bbox.ymax": 48.561131306,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:00:59.636Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:25:59",
+        "license": "etalab-2.0",
+        "original_file:size": 20568045,
+        "original_file:name": "DJI_0057.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 211,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/ee/55/9a/dd/3c97-4120-813f-727e4cfaccb9.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/ee/55/9a/dd/3c97-4120-813f-727e4cfaccb9/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/ee/55/9a/dd/3c97-4120-813f-727e4cfaccb9/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.70349525,
+          48.561131306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bbb7ff30-9fd1-47bc-81e5-9f9cbaf2d6de",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.703803639,
+        "bbox.ymin": 48.561580667,
+        "bbox.xmax": 7.703803639,
+        "bbox.ymax": 48.561580667,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:00:13.067Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:18:25",
+        "license": "etalab-2.0",
+        "original_file:size": 14878660,
+        "original_file:name": "DJI_0053.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 181,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/bb/b7/ff/30/9fd1-47bc-81e5-9f9cbaf2d6de.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/bb/b7/ff/30/9fd1-47bc-81e5-9f9cbaf2d6de/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/bb/b7/ff/30/9fd1-47bc-81e5-9f9cbaf2d6de/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.703803639,
+          48.561580667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "163dfae8-8296-4312-bbad-9a74a5b29f77",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.704065194,
+        "bbox.ymin": 48.561682278,
+        "bbox.xmax": 7.704065194,
+        "bbox.ymax": 48.561682278,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T14:00:05.541Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:16:52",
+        "license": "etalab-2.0",
+        "original_file:size": 13846348,
+        "original_file:name": "DJI_0052.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 248,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/16/3d/fa/e8/8296-4312-bbad-9a74a5b29f77.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/16/3d/fa/e8/8296-4312-bbad-9a74a5b29f77/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/16/3d/fa/e8/8296-4312-bbad-9a74a5b29f77/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.704065194,
+          48.561682278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "16412336-2bf9-400d-a24d-fb2a32a98b7e",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.704532917,
+        "bbox.ymin": 48.562125389,
+        "bbox.xmax": 7.704532917,
+        "bbox.ymax": 48.562125389,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T13:59:36.430Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:09:32",
+        "license": "etalab-2.0",
+        "original_file:size": 15298929,
+        "original_file:name": "DJI_0048.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 223,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/16/41/23/36/2bf9-400d-a24d-fb2a32a98b7e.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/16/41/23/36/2bf9-400d-a24d-fb2a32a98b7e/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/16/41/23/36/2bf9-400d-a24d-fb2a32a98b7e/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.704532917,
+          48.562125389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "85d65d51-f570-4a79-afad-de1422ba6d00",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.704759111,
+        "bbox.ymin": 48.562240556,
+        "bbox.xmax": 7.704759111,
+        "bbox.ymax": 48.562240556,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T13:59:28.702Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:07:52",
+        "license": "etalab-2.0",
+        "original_file:size": 20035997,
+        "original_file:name": "DJI_0047.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 243,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/85/d6/5d/51/f570-4a79-afad-de1422ba6d00.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/85/d6/5d/51/f570-4a79-afad-de1422ba6d00/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/85/d6/5d/51/f570-4a79-afad-de1422ba6d00/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.704759111,
+          48.562240556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "5ab89740-dba8-4232-9e99-217894a55b2d",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.70491225,
+        "bbox.ymin": 48.56226675,
+        "bbox.xmax": 7.70491225,
+        "bbox.ymax": 48.56226675,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T13:59:19.296Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:06:16",
+        "license": "etalab-2.0",
+        "original_file:size": 21316236,
+        "original_file:name": "DJI_0046.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 260,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/5a/b8/97/40/dba8-4232-9e99-217894a55b2d.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/5a/b8/97/40/dba8-4232-9e99-217894a55b2d/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/5a/b8/97/40/dba8-4232-9e99-217894a55b2d/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.70491225,
+          48.56226675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "a6ca84e4-dd8a-4cff-a656-4b2e6a86b6ee",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.704883917,
+        "bbox.ymin": 48.562022917,
+        "bbox.xmax": 7.704883917,
+        "bbox.ymax": 48.562022917,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T13:59:53.290Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:13:16",
+        "license": "etalab-2.0",
+        "original_file:size": 20061462,
+        "original_file:name": "DJI_0050.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 251,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/a6/ca/84/e4/dd8a-4cff-a656-4b2e6a86b6ee.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/a6/ca/84/e4/dd8a-4cff-a656-4b2e6a86b6ee/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/a6/ca/84/e4/dd8a-4cff-a656-4b2e6a86b6ee/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.704883917,
+          48.562022917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "c9760db9-6433-44ed-bc6e-04e133137500",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.70434475,
+        "bbox.ymin": 48.561928556,
+        "bbox.xmax": 7.70434475,
+        "bbox.ymax": 48.561928556,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T13:59:43.851Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:11:12",
+        "license": "etalab-2.0",
+        "original_file:size": 14046049,
+        "original_file:name": "DJI_0049.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 80,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/c9/76/0d/b9/6433-44ed-bc6e-04e133137500.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/c9/76/0d/b9/6433-44ed-bc6e-04e133137500/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/c9/76/0d/b9/6433-44ed-bc6e-04e133137500/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.70434475,
+          48.561928556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "1ef0e517-2c99-463f-b87a-a733bffa8b13",
+        "stac_extensions": [
+          "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/perspective-imagery/v1.0.0/schema.json",
+          "https://stac-extensions.github.io/tiled-assets/v1.0.0/schema.json"
+        ],
+        "bbox.xmin": 7.70419,
+        "bbox.ymin": 48.561794583,
+        "bbox.xmax": 7.70419,
+        "bbox.ymax": 48.561794583,
+        "collection": "8c845314-914d-470e-aeda-02f366ba1167",
+        "created": "2024-05-17T13:59:58.502Z",
+        "updated": "2025-06-02T14:38:33.414Z",
+        "datetime": "2024-04-25T10:15:16",
+        "license": "etalab-2.0",
+        "original_file:size": 14230312,
+        "original_file:name": "DJI_0051.JPG",
+        "panoramax:horizontal_pixel_density": 23,
+        "quality:horizontal_accuracy": null,
+        "view:azimuth": 228,
+        "pers:interior_orientation.camera_manufacturer": "DJI",
+        "pers:interior_orientation.camera_model": "FC3582",
+        "pers:interior_orientation.field_of_view": 360,
+        "pers:interior_orientation.focal_length": 6.7199998,
+        "pers:interior_orientation.sensor_array_dimensions": [
+          8192,
+          4096
+        ],
+        "semantics": [
+          {
+            "key": "transport",
+            "value": "drone",
+            "on": {
+              "field": "collection",
+              "id": null,
+              "geometry": null
+            }
+          }
+        ],
+        "assets": [
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/1e/f0/e5/17/2c99-463f-b87a-a733bffa8b13.jpg",
+            "title": "HD picture",
+            "description": "Highest resolution available of this picture",
+            "type": "image/jpeg",
+            "roles": [
+              "data"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/1e/f0/e5/17/2c99-463f-b87a-a733bffa8b13/sd.jpg",
+            "title": "SD picture",
+            "description": "Picture in standard definition (fixed width of 2048px)",
+            "type": "image/jpeg",
+            "roles": [
+              "visual"
+            ]
+          },
+          {
+            "href": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/derivates/1e/f0/e5/17/2c99-463f-b87a-a733bffa8b13/thumb.jpg",
+            "title": "Thumbnail",
+            "description": "Picture in low definition (fixed width of 500px)",
+            "type": "image/jpeg",
+            "roles": [
+              "thumbnail"
+            ]
+          }
+        ],
+        "providers": [
+          {
+            "id": "5762b0ba-36cc-4d6b-b9dc-6357c770b6ec",
+            "name": "eurométropole de strasbourg",
+            "roles": [
+              "producer"
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
+            "rel": "license",
+            "title": "License for this object (etalab-2.0)",
+            "type": null
+          }
+        ],
+        "instance.name": "ign",
+        "instance.url": "https://panoramax.ign.fr",
+        "provider_name": "eurométropole de strasbourg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.70419,
+          48.561794583
         ]
       }
     },
