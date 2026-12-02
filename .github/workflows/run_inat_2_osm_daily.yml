@@ -37,6 +37,9 @@ jobs:
           python inat_2_osm_geojson.py
           cd ../..
 
+      - name: Générer la page des nouveautés
+        run: python osm/inaturalist/geojson_daily_diffs.py
+
       - name: Commit and push changes
         if: steps.run_inat_to_osm.outcome == 'success'  # Commit uniquement si tout a réussi
         run: |
