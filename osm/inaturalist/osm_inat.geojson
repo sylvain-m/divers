@@ -4807,41 +4807,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.1680486,
-          41.7946793
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 3024026843,
-        "osm_url": "https://www.openstreetmap.org/node/3024026843",
-        "obs_ids": "148314368;236686895;358912422;359858670;377412598",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=148314368,236686895,358912422,359858670,377412598",
-        "tags": {
-          "circumference": "4.50",
-          "denotation": "natural_monument",
-          "genus": "Quercus",
-          "height": "20",
-          "leaf_type": "broadleaved",
-          "monument": "yes",
-          "name": "Roure del Giol",
-          "name:ca": "Roure del Giol",
-          "natural": "tree",
-          "protected": "yes",
-          "ref": "MA-42.055.01",
-          "ref:inaturalist.org": "148314368;236686895;358912422;359858670",
-          "species": "Quercus pubescens",
-          "species:ca": "Roure martinenc",
-          "wikidata": "Q11946352",
-          "wikipedia": "ca:Roure del Giol"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.295515,
           48.8587642
         ]
@@ -4956,6 +4921,33 @@
           "wikidata": "Q12614513",
           "wikimedia_commons": "Category:Jangseong_Danjeon-ri_Zelkova_tree",
           "wikipedia": "ko:장성 단전리 느티나무"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0203937,
+          48.6789814
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 11460965392,
+        "osm_url": "https://www.openstreetmap.org/node/11460965392",
+        "obs_ids": "104020288;104306521;106638425;378494153",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=104020288,104306521,106638425,378494153",
+        "tags": {
+          "denotation": "landmark",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "104020288;104306521;106638425",
+          "species": "Fraxinus excelsior",
+          "species:wikidata": "Q156907",
+          "species:wikipedia": "fr:Frêne élevé"
         }
       }
     },
@@ -5086,35 +5078,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.6396427,
-          46.6348913
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 2431358694,
-        "osm_url": "https://www.openstreetmap.org/node/2431358694",
-        "obs_ids": "373283689",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=373283689",
-        "tags": {
-          "denotation": "natural_monument",
-          "full_name": "Chêne de Montaloyer ou Piperon",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "name": "Chêne de Montaloyer",
-          "natural": "tree",
-          "species": "Quercus petraea",
-          "species:fr": "Chêne sessile",
-          "species:wikidata": "Q158608",
-          "species:wikipedia": "fr:Quercus petraea"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.751559,
           46.651617
         ]
@@ -5137,6 +5100,41 @@
           "species:fr": "Chêne pédonculé",
           "start_date": "mid C16..late C16",
           "tourism": "attraction"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1680486,
+          41.7946793
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 3024026843,
+        "osm_url": "https://www.openstreetmap.org/node/3024026843",
+        "obs_ids": "148314368;236686895;358912422;359858670;377412598",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=148314368,236686895,358912422,359858670,377412598",
+        "tags": {
+          "circumference": "4.50",
+          "denotation": "natural_monument",
+          "genus": "Quercus",
+          "height": "20",
+          "leaf_type": "broadleaved",
+          "monument": "yes",
+          "name": "Roure del Giol",
+          "name:ca": "Roure del Giol",
+          "natural": "tree",
+          "protected": "yes",
+          "ref": "MA-42.055.01",
+          "ref:inaturalist.org": "148314368;236686895;358912422;359858670",
+          "species": "Quercus pubescens",
+          "species:ca": "Roure martinenc",
+          "wikidata": "Q11946352",
+          "wikipedia": "ca:Roure del Giol"
         }
       }
     },
@@ -5325,6 +5323,35 @@
           "genus": "Salix",
           "natural": "tree",
           "species": "Salix babylonica"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6396427,
+          46.6348913
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 2431358694,
+        "osm_url": "https://www.openstreetmap.org/node/2431358694",
+        "obs_ids": "373283689",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=373283689",
+        "tags": {
+          "denotation": "natural_monument",
+          "full_name": "Chêne de Montaloyer ou Piperon",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "name": "Chêne de Montaloyer",
+          "natural": "tree",
+          "species": "Quercus petraea",
+          "species:fr": "Chêne sessile",
+          "species:wikidata": "Q158608",
+          "species:wikipedia": "fr:Quercus petraea"
         }
       }
     },
@@ -5532,32 +5559,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -16.3134853,
-          28.4876285
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 13985898817,
-        "osm_url": "https://www.openstreetmap.org/node/13985898817",
-        "obs_ids": "72431498;120148238;148717145;229656365;267549863;267566238;314302742;372378418",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=72431498,120148238,148717145,229656365,267549863,267566238,314302742,372378418",
-        "tags": {
-          "denotation": "landmark",
-          "leaf_cycle": "evergreen",
-          "name": "Drago del Adelantado",
-          "natural": "tree",
-          "ref:inaturalist.org": "72431498",
-          "species": "Dracaena draco",
-          "species:wikidata": "Q157952"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -61.6943815,
           16.1736874
         ]
@@ -5747,36 +5748,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.0294025,
-          48.4282785
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 8640165826,
-        "osm_url": "https://www.openstreetmap.org/node/8640165826",
-        "obs_ids": "367413297;367413304",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=367413297,367413304",
-        "tags": {
-          "denotation": "landmark",
-          "height": "19.6",
-          "height:2024-04-13": "19.6",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "367413297;367413304",
-          "source:height:2024-04-13": "IGN Lidar HD",
-          "species": "Aesculus hippocastanum",
-          "species:fr": "Marronnier d'Inde",
-          "species:wikidata": "Q26899"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -76.5878556,
           39.4159157
         ]
@@ -5893,6 +5864,32 @@
           "species:it": "Fico magnolioide",
           "species:wikidata": "Q1439079",
           "species:wikipedia": "it:Ficus macrophylla"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.3134853,
+          28.4876285
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 13985898817,
+        "osm_url": "https://www.openstreetmap.org/node/13985898817",
+        "obs_ids": "72431498;120148238;148717145;229656365;267549863;267566238;314302742;372378418",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=72431498,120148238,148717145,229656365,267549863,267566238,314302742,372378418",
+        "tags": {
+          "denotation": "landmark",
+          "leaf_cycle": "evergreen",
+          "name": "Drago del Adelantado",
+          "natural": "tree",
+          "ref:inaturalist.org": "72431498",
+          "species": "Dracaena draco",
+          "species:wikidata": "Q157952"
         }
       }
     },
@@ -6107,22 +6104,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.4585579,
-          -33.9564569
+          0.0294025,
+          48.4282785
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 13873469668,
-        "osm_url": "https://www.openstreetmap.org/node/13873469668",
-        "obs_ids": "363604443",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=363604443",
+        "osm_id": 8640165826,
+        "osm_url": "https://www.openstreetmap.org/node/8640165826",
+        "obs_ids": "367413297;367413304",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=367413297,367413304",
         "tags": {
-          "denotation": "urban",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "needleleaved",
+          "denotation": "landmark",
+          "height": "19.6",
+          "height:2024-04-13": "19.6",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
           "natural": "tree",
-          "ref:inaturalist.org": "363604443"
+          "ref:inaturalist.org": "367413297;367413304",
+          "source:height:2024-04-13": "IGN Lidar HD",
+          "species": "Aesculus hippocastanum",
+          "species:fr": "Marronnier d'Inde",
+          "species:wikidata": "Q26899"
         }
       }
     },
@@ -6246,34 +6249,6 @@
           "tourism": "attraction",
           "website": "https://www.fokert.hu/listing/kondor-utcai-libanoni-cedrus/",
           "wheelchair": "yes"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0835506,
-          48.4294038
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 5293753815,
-        "osm_url": "https://www.openstreetmap.org/node/5293753815",
-        "obs_ids": "360554812",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=360554812",
-        "tags": {
-          "denotation": "urban",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "360554812",
-          "source": "Bing",
-          "species": "Broussonetia papyrifera",
-          "species:wikidata": "Q389185",
-          "species:wikipedia": "fr:Broussonetia papyrifera"
         }
       }
     },
@@ -6494,6 +6469,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.4585579,
+          -33.9564569
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 13873469668,
+        "osm_url": "https://www.openstreetmap.org/node/13873469668",
+        "obs_ids": "363604443",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=363604443",
+        "tags": {
+          "denotation": "urban",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "needleleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "363604443"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           145.6587597,
           -17.1775099
         ]
@@ -6645,6 +6644,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.0835506,
+          48.4294038
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 5293753815,
+        "osm_url": "https://www.openstreetmap.org/node/5293753815",
+        "obs_ids": "360554812",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=360554812",
+        "tags": {
+          "denotation": "urban",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "360554812",
+          "source": "Bing",
+          "species": "Broussonetia papyrifera",
+          "species:wikidata": "Q389185",
+          "species:wikipedia": "fr:Broussonetia papyrifera"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.6185639,
           36.1913565
         ]
@@ -6662,34 +6689,6 @@
           "ref:inaturalist.org": "31820156;110479808;222351340;249125786;289545332;310950284;358130912",
           "wikidata": "Q7596912",
           "wikipedia": "en:Stagg (tree)"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.6837766,
-          47.3846335
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 5879881523,
-        "osm_url": "https://www.openstreetmap.org/node/5879881523",
-        "obs_ids": "55384126;154080373;159553073;181371993;357892757",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=55384126,154080373,159553073,181371993,357892757",
-        "tags": {
-          "denotation": "natural_monument",
-          "height": "43.4",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "needleleaved",
-          "natural": "tree",
-          "source:height": "IGN Lidar HD - 2023-02-08",
-          "species": "Sequoiadendron giganteum",
-          "species:wikidata": "Q149851",
-          "species:wikipedia": "fr:Séquoia géant"
         }
       }
     },
@@ -6813,26 +6812,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.2815945,
-          43.6956958
+          0.6837766,
+          47.3846335
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 3681196077,
-        "osm_url": "https://www.openstreetmap.org/node/3681196077",
-        "obs_ids": "353853425",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=353853425",
+        "osm_id": 5879881523,
+        "osm_url": "https://www.openstreetmap.org/node/5879881523",
+        "obs_ids": "55384126;154080373;159553073;181371993;357892757",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=55384126,154080373,159553073,181371993,357892757",
         "tags": {
-          "denotation": "park",
+          "denotation": "natural_monument",
+          "height": "43.4",
           "leaf_cycle": "evergreen",
-          "leaf_type": "broadleaved",
+          "leaf_type": "needleleaved",
           "natural": "tree",
-          "ref:inaturalist.org": "353853425",
-          "species": "Quercus ilex",
-          "species:fr": "Chêne vert",
-          "species:wikidata": "Q218155",
-          "species:wikipedia": "fr:Chêne vert"
+          "source:height": "IGN Lidar HD - 2023-02-08",
+          "species": "Sequoiadendron giganteum",
+          "species:wikidata": "Q149851",
+          "species:wikipedia": "fr:Séquoia géant"
         }
       }
     },
@@ -7116,36 +7115,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.870188,
-          41.7482363
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 2475749380,
-        "osm_url": "https://www.openstreetmap.org/node/2475749380",
-        "obs_ids": "84955631;349300188;351533415",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=84955631,349300188,351533415",
-        "tags": {
-          "denotation": "natural_monument",
-          "description": "Labellisé arbre remarquable de France par l'association A.R.B.R.E.S. en 2017",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "broadleaved",
-          "name": "Olivier millénaire",
-          "natural": "tree",
-          "ref:inaturalist.org": "351533415",
-          "species": "Olea europaea",
-          "species:fr": "Olivier",
-          "species:wikidata": "Q37083",
-          "species:wikipedia": "fr:Olea europaea"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -6.482575,
           37.1285546
         ]
@@ -7166,6 +7135,34 @@
           "species": "Olea europaea",
           "species:es": "Acebuche",
           "species:wikidata": "Q37083"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2815945,
+          43.6956958
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 3681196077,
+        "osm_url": "https://www.openstreetmap.org/node/3681196077",
+        "obs_ids": "353853425",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=353853425",
+        "tags": {
+          "denotation": "park",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "353853425",
+          "species": "Quercus ilex",
+          "species:fr": "Chêne vert",
+          "species:wikidata": "Q218155",
+          "species:wikipedia": "fr:Chêne vert"
         }
       }
     },
@@ -7444,30 +7441,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.553699,
-          55.4622998
+          8.870188,
+          41.7482363
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 5122619926,
-        "osm_url": "https://www.openstreetmap.org/node/5122619926",
-        "obs_ids": "349871951",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=349871951",
+        "osm_id": 2475749380,
+        "osm_url": "https://www.openstreetmap.org/node/2475749380",
+        "obs_ids": "84955631;349300188;351533415",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=84955631,349300188,351533415",
         "tags": {
-          "circumference": "9.74m",
           "denotation": "natural_monument",
-          "genus": "Quercus",
-          "leaf_cycle": "deciduous",
+          "description": "Labellisé arbre remarquable de France par l'association A.R.B.R.E.S. en 2017",
+          "leaf_cycle": "evergreen",
           "leaf_type": "broadleaved",
-          "name": "Capon Tree",
+          "name": "Olivier millénaire",
           "natural": "tree",
-          "species": "Quercus petraea",
-          "tourism": "attraction",
-          "wheelchair": "no",
-          "wikidata": "Q5036084",
-          "wikimedia_commons": "Category:Capon_Tree",
-          "wikipedia": "en:Capon Oak Tree"
+          "ref:inaturalist.org": "351533415",
+          "species": "Olea europaea",
+          "species:fr": "Olivier",
+          "species:wikidata": "Q37083",
+          "species:wikipedia": "fr:Olea europaea"
         }
       }
     },
@@ -7766,22 +7761,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.6554541,
-          48.4826908
+          -2.553699,
+          55.4622998
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 5471954461,
-        "osm_url": "https://www.openstreetmap.org/node/5471954461",
-        "obs_ids": "347631180",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=347631180",
+        "osm_id": 5122619926,
+        "osm_url": "https://www.openstreetmap.org/node/5122619926",
+        "obs_ids": "349871951",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=349871951",
         "tags": {
-          "denotation": "park",
-          "genus": "Cephalotaxus",
-          "leaf_cycle": "evergreen",
+          "circumference": "9.74m",
+          "denotation": "natural_monument",
+          "genus": "Quercus",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "name": "Capon Tree",
           "natural": "tree",
-          "ref:inaturalist.org": "347631180"
+          "species": "Quercus petraea",
+          "tourism": "attraction",
+          "wheelchair": "no",
+          "wikidata": "Q5036084",
+          "wikimedia_commons": "Category:Capon_Tree",
+          "wikipedia": "en:Capon Oak Tree"
         }
       }
     },
@@ -7997,28 +8000,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -76.3303786,
-          37.0231544
+          0.6554541,
+          48.4826908
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 2738825743,
-        "osm_url": "https://www.openstreetmap.org/node/2738825743",
-        "obs_ids": "17475431;105627860;113113243;153539178;154647507;198724579;230384484;265773713;265773737;271946517;327158097;327332858;328783291;340115062;345577527",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=17475431,105627860,113113243,153539178,154647507,198724579,230384484,265773713,265773737,271946517,327158097,327332858,328783291,340115062,345577527",
+        "osm_id": 5471954461,
+        "osm_url": "https://www.openstreetmap.org/node/5471954461",
+        "obs_ids": "347631180",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=347631180",
         "tags": {
-          "denotation": "natural_monument",
-          "genus": "Quercus",
+          "denotation": "park",
+          "genus": "Cephalotaxus",
           "leaf_cycle": "evergreen",
-          "leaf_type": "broadleaved",
-          "name": "Emancipation Oak",
           "natural": "tree",
-          "ref:inaturalist.org": "113113243",
-          "species": "Quercus virginiana",
-          "species:wikidata": "Q1758722",
-          "website": "https://www.hamptonu.edu/about/emancipation_oak.cfm",
-          "wikidata": "Q5368989"
+          "ref:inaturalist.org": "347631180"
         }
       }
     },
@@ -8216,33 +8213,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.8697197,
-          46.9182628
+          -76.3303786,
+          37.0231544
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 2435508905,
-        "osm_url": "https://www.openstreetmap.org/node/2435508905",
-        "obs_ids": "344214832",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=344214832",
+        "osm_id": 2738825743,
+        "osm_url": "https://www.openstreetmap.org/node/2738825743",
+        "obs_ids": "17475431;105627860;113113243;153539178;154647507;198724579;230384484;265773713;265773737;271946517;327158097;327332858;328783291;340115062;345577527",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=17475431,105627860,113113243,153539178,154647507,198724579,230384484,265773713,265773737,271946517,327158097,327332858,328783291,340115062,345577527",
         "tags": {
-          "alt_name": "Le Tille de Bracon",
-          "circumference": "12.6",
           "denotation": "natural_monument",
-          "description": "Label \"Arbre remarquable de France\" par l'association A.R.B.R.E.S",
-          "height": "25",
-          "leaf_cycle": "deciduous",
+          "genus": "Quercus",
+          "leaf_cycle": "evergreen",
           "leaf_type": "broadleaved",
-          "name": "Tilleul de Granges Sauvaget",
+          "name": "Emancipation Oak",
           "natural": "tree",
-          "source": "Bing",
-          "species": "Tilia cordata",
-          "species:fr": "Tilleul à petites feuilles",
-          "species:wikidata": "Q158746",
-          "start_date": "1477",
-          "tourism": "yes",
-          "wikipedia": "fr:Bracon#Sites"
+          "ref:inaturalist.org": "113113243",
+          "species": "Quercus virginiana",
+          "species:wikidata": "Q1758722",
+          "website": "https://www.hamptonu.edu/about/emancipation_oak.cfm",
+          "wikidata": "Q5368989"
         }
       }
     },
@@ -8524,6 +8516,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.8697197,
+          46.9182628
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 2435508905,
+        "osm_url": "https://www.openstreetmap.org/node/2435508905",
+        "obs_ids": "344214832",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=344214832",
+        "tags": {
+          "alt_name": "Le Tille de Bracon",
+          "circumference": "12.6",
+          "denotation": "natural_monument",
+          "description": "Label \"Arbre remarquable de France\" par l'association A.R.B.R.E.S",
+          "height": "25",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "name": "Tilleul de Granges Sauvaget",
+          "natural": "tree",
+          "source": "Bing",
+          "species": "Tilia cordata",
+          "species:fr": "Tilleul à petites feuilles",
+          "species:wikidata": "Q158746",
+          "start_date": "1477",
+          "tourism": "yes",
+          "wikipedia": "fr:Bracon#Sites"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -81.8705891,
           26.6425304
         ]
@@ -8597,34 +8624,6 @@
           "species:wikidata": "Q179729",
           "wikidata": "Q4463960",
           "wikipedia": "en:Llangernyw Yew"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.3986744,
-          47.081329
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 9269973350,
-        "osm_url": "https://www.openstreetmap.org/node/9269973350",
-        "obs_ids": "340658689",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=340658689",
-        "tags": {
-          "denotation": "landmark",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "340658689",
-          "species": "Fagus sylvatica",
-          "species:fr": "Hêtre commun",
-          "species:wikidata": "Q146149",
-          "species:wikipedia": "fr:Hêtre commun"
         }
       }
     },
@@ -8927,6 +8926,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.3986744,
+          47.081329
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 9269973350,
+        "osm_url": "https://www.openstreetmap.org/node/9269973350",
+        "obs_ids": "340658689",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=340658689",
+        "tags": {
+          "denotation": "landmark",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "340658689",
+          "species": "Fagus sylvatica",
+          "species:fr": "Hêtre commun",
+          "species:wikidata": "Q146149",
+          "species:wikipedia": "fr:Hêtre commun"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.9413432,
           56.250552
         ]
@@ -9046,33 +9073,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.7883659,
-          48.5050187
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 13814277408,
-        "osm_url": "https://www.openstreetmap.org/node/13814277408",
-        "obs_ids": "338867126",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=338867126",
-        "tags": {
-          "denotation": "landmark",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "needleleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "338867126",
-          "species": "Sequoiadendron giganteum",
-          "species:wikidata": "Q149851",
-          "species:wikipedia": "fr:Séquoia géant"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           46.3050381,
           -15.7215821
         ]
@@ -9176,34 +9176,6 @@
           "species:wikidata": "Q157952",
           "species:wikipedia": "es:Dracaena draco",
           "start_date": "1718"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.8028062,
-          46.5048505
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 8434139892,
-        "osm_url": "https://www.openstreetmap.org/node/8434139892",
-        "obs_ids": "336574146",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=336574146",
-        "tags": {
-          "circumference": "4.80",
-          "denotation": "landmark",
-          "genus": "Quercus",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "name": "Le Chêne Rond",
-          "natural": "tree",
-          "ref:inaturalist.org": "336574146",
-          "wikimedia_commons": "File:Le chêne rond - La Buxerette.jpg"
         }
       }
     },
@@ -9348,6 +9320,33 @@
           "species:fr": "Platane commun",
           "species:wikidata": "Q161374",
           "species:wikipedia": "fr:Platane commun"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7883659,
+          48.5050187
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 13814277408,
+        "osm_url": "https://www.openstreetmap.org/node/13814277408",
+        "obs_ids": "338867126",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=338867126",
+        "tags": {
+          "denotation": "landmark",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "needleleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "338867126",
+          "species": "Sequoiadendron giganteum",
+          "species:wikidata": "Q149851",
+          "species:wikipedia": "fr:Séquoia géant"
         }
       }
     },
@@ -9513,32 +9512,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -15.061311,
-          11.2443952
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 4739937622,
-        "osm_url": "https://www.openstreetmap.org/node/4739937622",
-        "obs_ids": "19994722;333984956",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=19994722,333984956",
-        "tags": {
-          "denotation": "natural_monument",
-          "leaf_type": "broadleaved",
-          "name": "Poilau Grande",
-          "natural": "tree",
-          "ref:inaturalist.org": "19994722",
-          "species": "Ceiba pentandra",
-          "species:wikidata": "Q138617"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -156.677592,
           20.8717549
         ]
@@ -9628,6 +9601,34 @@
           "species": "Platanus × hispanica",
           "species:wikidata": "Q161374",
           "start_date": "1820"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.8028062,
+          46.5048505
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 8434139892,
+        "osm_url": "https://www.openstreetmap.org/node/8434139892",
+        "obs_ids": "336574146",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=336574146",
+        "tags": {
+          "circumference": "4.80",
+          "denotation": "landmark",
+          "genus": "Quercus",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "name": "Le Chêne Rond",
+          "natural": "tree",
+          "ref:inaturalist.org": "336574146",
+          "wikimedia_commons": "File:Le chêne rond - La Buxerette.jpg"
         }
       }
     },
@@ -9780,25 +9781,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -13.2356238,
-          8.4871476
+          -15.061311,
+          11.2443952
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 3563419693,
-        "osm_url": "https://www.openstreetmap.org/node/3563419693",
-        "obs_ids": "66722583;331720327",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=66722583,331720327",
+        "osm_id": 4739937622,
+        "osm_url": "https://www.openstreetmap.org/node/4739937622",
+        "obs_ids": "19994722;333984956",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=19994722,333984956",
         "tags": {
-          "name": "The Cotton Tree",
+          "denotation": "natural_monument",
+          "leaf_type": "broadleaved",
+          "name": "Poilau Grande",
           "natural": "tree",
-          "ref:inaturalist.org": "66722583;331720327",
+          "ref:inaturalist.org": "19994722",
           "species": "Ceiba pentandra",
-          "species:wikidata": "Q138617",
-          "tourism": "attraction",
-          "wikidata": "Q602200",
-          "wikipedia": "en:Cotton Tree (Sierra Leone)"
+          "species:wikidata": "Q138617"
         }
       }
     },
@@ -10082,6 +10082,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -13.2356238,
+          8.4871476
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 3563419693,
+        "osm_url": "https://www.openstreetmap.org/node/3563419693",
+        "obs_ids": "66722583;331720327",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=66722583,331720327",
+        "tags": {
+          "name": "The Cotton Tree",
+          "natural": "tree",
+          "ref:inaturalist.org": "66722583;331720327",
+          "species": "Ceiba pentandra",
+          "species:wikidata": "Q138617",
+          "tourism": "attraction",
+          "wikidata": "Q602200",
+          "wikipedia": "en:Cotton Tree (Sierra Leone)"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.380459,
           35.9485038
         ]
@@ -10128,33 +10155,6 @@
           "leaf_type": "broadleaved",
           "natural": "tree",
           "ref:inaturalist.org": "309355350"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.9034984,
-          47.038436
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 9528679359,
-        "osm_url": "https://www.openstreetmap.org/node/9528679359",
-        "obs_ids": "145859324;147547723;326419053",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=145859324,147547723,326419053",
-        "tags": {
-          "circumference": "7.70 m",
-          "denotation": "urban",
-          "diameter_crown": "23.78 m",
-          "height": "43.59",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "needleleaved",
-          "natural": "tree",
-          "species": "Sequoia sempervirens"
         }
       }
     },
@@ -10283,30 +10283,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.7043786,
-          -20.4414302
+          -122.9034984,
+          47.038436
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 7161353478,
-        "osm_url": "https://www.openstreetmap.org/node/7161353478",
-        "obs_ids": "107076110;178005298;178504800;178505462;247616243;278150080;308165622;324230448",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=107076110,178005298,178504800,178505462,247616243,278150080,308165622,324230448",
+        "osm_id": 9528679359,
+        "osm_url": "https://www.openstreetmap.org/node/9528679359",
+        "obs_ids": "145859324;147547723;326419053",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=145859324,147547723,326419053",
         "tags": {
-          "denotation": "natural_monument",
-          "diameter": "5.25 meters",
-          "height": "65",
+          "circumference": "7.70 m",
+          "denotation": "urban",
+          "diameter_crown": "23.78 m",
+          "height": "43.59",
           "leaf_cycle": "evergreen",
-          "leaf_type": "broadleaved",
-          "name": "Big Tree",
+          "leaf_type": "needleleaved",
           "natural": "tree",
-          "ref:inaturalist.org": "107076110;178005298;178504800;178505462;247616243;278150080;308165622;324230448",
-          "species": "Khaya anthotheca",
-          "species:wikidata": "Q291815",
-          "species:wikipedia": "en:Khaya anthotheca",
-          "wikidata": "Q18358030",
-          "wikipedia": "en:Big Tree in Chirinda Forest"
+          "species": "Sequoia sempervirens"
         }
       }
     },
@@ -10588,39 +10583,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.7029403,
-          49.2757242
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 1432266529,
-        "osm_url": "https://www.openstreetmap.org/node/1432266529",
-        "obs_ids": "85460535;319197065;320881235",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=85460535,319197065,320881235",
-        "tags": {
-          "denotation": "landmark",
-          "height": "32",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "name": "Arbre de la Liberté",
-          "natural": "tree",
-          "ref:inaturalist.org": "85460535;319197065;320881235",
-          "source": "https://www.monumentaltrees.com/fr/fra/calvados/bayeux/2264_cathedraledebayeux/",
-          "species": "Platanus × hispanica",
-          "species:fr": "Platane commun",
-          "species:wikidata": "Q161374",
-          "species:wikipedia": "fr:Platane commun",
-          "start_date": "1797",
-          "wikidata": "Q58477592"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -6.5206753,
           43.3045311
         ]
@@ -10691,6 +10653,38 @@
         "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=294564995,324011155",
         "tags": {
           "natural": "tree"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7043786,
+          -20.4414302
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 7161353478,
+        "osm_url": "https://www.openstreetmap.org/node/7161353478",
+        "obs_ids": "107076110;178005298;178504800;178505462;247616243;278150080;308165622;324230448",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=107076110,178005298,178504800,178505462,247616243,278150080,308165622,324230448",
+        "tags": {
+          "denotation": "natural_monument",
+          "diameter": "5.25 meters",
+          "height": "65",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "broadleaved",
+          "name": "Big Tree",
+          "natural": "tree",
+          "ref:inaturalist.org": "107076110;178005298;178504800;178505462;247616243;278150080;308165622;324230448",
+          "species": "Khaya anthotheca",
+          "species:wikidata": "Q291815",
+          "species:wikipedia": "en:Khaya anthotheca",
+          "wikidata": "Q18358030",
+          "wikipedia": "en:Big Tree in Chirinda Forest"
         }
       }
     },
@@ -10877,6 +10871,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.7029403,
+          49.2757242
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 1432266529,
+        "osm_url": "https://www.openstreetmap.org/node/1432266529",
+        "obs_ids": "85460535;319197065;320881235",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=85460535,319197065,320881235",
+        "tags": {
+          "denotation": "landmark",
+          "height": "32",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "name": "Arbre de la Liberté",
+          "natural": "tree",
+          "ref:inaturalist.org": "85460535;319197065;320881235",
+          "source": "https://www.monumentaltrees.com/fr/fra/calvados/bayeux/2264_cathedraledebayeux/",
+          "species": "Platanus × hispanica",
+          "species:fr": "Platane commun",
+          "species:wikidata": "Q161374",
+          "species:wikipedia": "fr:Platane commun",
+          "start_date": "1797",
+          "wikidata": "Q58477592"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.1097156,
           48.3950312
         ]
@@ -11013,34 +11040,6 @@
           "species:fr": "Chêne sessile",
           "species:wikidata": "Q158608",
           "species:wikipedia": "fr:Quercus petraea"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.5514545,
-          48.4035406
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 13205401225,
-        "osm_url": "https://www.openstreetmap.org/node/13205401225",
-        "obs_ids": "165004690;319599944",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=165004690,319599944",
-        "tags": {
-          "denotation": "park",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "needleleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "319599944",
-          "species": "Taxodium distichum",
-          "species:fr": "Cyprès chauve",
-          "species:wikidata": "Q148950",
-          "species:wikipedia": "fr:Taxodium distichum"
         }
       }
     },
@@ -11255,35 +11254,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -21.9419194,
-          64.147444
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 8933959305,
-        "osm_url": "https://www.openstreetmap.org/node/8933959305",
-        "obs_ids": "15420717;34381075;122162138;205186362;227266372;292941748;318577886",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=15420717,34381075,122162138,205186362,227266372,292941748,318577886",
-        "tags": {
-          "denotation": "natural_monument",
-          "description": "believed to be the oldest tree in Reykjavík, planted in 1884 by Schierbeck, Director General of public health back then",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "name": "Silfurreynir Tree",
-          "natural": "tree",
-          "ref:inaturalist.org": "292941748",
-          "species": "Scandosorbus intermedia",
-          "species:wikidata": "Q95988426",
-          "start_date": "1884"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.324788,
           48.4491212
         ]
@@ -11365,6 +11335,34 @@
           "was:leaf_cycle": "deciduous",
           "was:leaf_type": "broadleaved",
           "was:natural": "tree"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.5514545,
+          48.4035406
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 13205401225,
+        "osm_url": "https://www.openstreetmap.org/node/13205401225",
+        "obs_ids": "165004690;319599944",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=165004690,319599944",
+        "tags": {
+          "denotation": "park",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "needleleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "319599944",
+          "species": "Taxodium distichum",
+          "species:fr": "Cyprès chauve",
+          "species:wikidata": "Q148950",
+          "species:wikipedia": "fr:Taxodium distichum"
         }
       }
     },
@@ -11578,25 +11576,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.1019637,
-          48.4197552
+          -21.9419194,
+          64.147444
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 11411799236,
-        "osm_url": "https://www.openstreetmap.org/node/11411799236",
-        "obs_ids": "316541239",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=316541239",
+        "osm_id": 8933959305,
+        "osm_url": "https://www.openstreetmap.org/node/8933959305",
+        "obs_ids": "15420717;34381075;122162138;205186362;227266372;292941748;318577886",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=15420717,34381075,122162138,205186362,227266372,292941748,318577886",
         "tags": {
-          "denotation": "park",
+          "denotation": "natural_monument",
+          "description": "believed to be the oldest tree in Reykjavík, planted in 1884 by Schierbeck, Director General of public health back then",
           "leaf_cycle": "deciduous",
           "leaf_type": "broadleaved",
+          "name": "Silfurreynir Tree",
           "natural": "tree",
-          "ref:inaturalist.org": "316541239",
-          "species": "Pyrus salicifolia",
-          "species:wikidata": "Q1591053",
-          "species:wikipedia": "fr:Poirier à feuilles de saule"
+          "ref:inaturalist.org": "292941748",
+          "species": "Scandosorbus intermedia",
+          "species:wikidata": "Q95988426",
+          "start_date": "1884"
         }
       }
     },
@@ -11709,6 +11709,93 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.5488564,
+          43.7339871
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 687085076,
+        "osm_url": "https://www.openstreetmap.org/node/687085076",
+        "obs_ids": "313664136",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=313664136",
+        "tags": {
+          "circumference": "6.12",
+          "denotation": "natural_monument",
+          "genus": "Platanus",
+          "genus:fr": "Platane",
+          "height": "20",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "name": "Le Roi Platane",
+          "natural": "tree",
+          "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010",
+          "species": "Platanus x hispanica",
+          "species:wikidata": "Q161374",
+          "start_date": "1848",
+          "website": "https://krapooarboricole.wordpress.com/2009/10/14/le-roi-platane-saint-guilhem-le-desert-herault"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4191454,
+          41.9618284
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 2068757419,
+        "osm_url": "https://www.openstreetmap.org/node/2068757419",
+        "obs_ids": "203168737;310736752",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=203168737,310736752",
+        "tags": {
+          "denotation": "landmark",
+          "description": "Árbol Singular",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "needleleaved",
+          "name": "Ciprés de Silos",
+          "natural": "tree",
+          "ref:inaturalist.org": "310736752",
+          "source": "survey",
+          "species": "Cupressus sempervirens",
+          "website": "https://www.burgos.es/sites/default/files/file/page/catalogo_provincial_de_arboles_singulares_0.pdf",
+          "wikidata": "Q108050576"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.0239337,
+          -43.8100798
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 3270091965,
+        "osm_url": "https://www.openstreetmap.org/node/3270091965",
+        "obs_ids": "113697996;177963701;311636171",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=113697996,177963701,311636171",
+        "tags": {
+          "denotation": "natural_monument",
+          "leaf_cycle": "evergreen",
+          "name": "Big Totara",
+          "natural": "tree",
+          "ref:inaturalist.org": "113697996;177963701;311636171"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.0764774,
           48.8417229
         ]
@@ -11726,6 +11813,33 @@
           "leaf_type": "needleleaved",
           "natural": "tree",
           "ref:inaturalist.org": "315811178"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1019637,
+          48.4197552
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 11411799236,
+        "osm_url": "https://www.openstreetmap.org/node/11411799236",
+        "obs_ids": "316541239",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=316541239",
+        "tags": {
+          "denotation": "park",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "316541239",
+          "species": "Pyrus salicifolia",
+          "species:wikidata": "Q1591053",
+          "species:wikipedia": "fr:Poirier à feuilles de saule"
         }
       }
     },
@@ -11853,128 +11967,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.5488564,
-          43.7339871
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 687085076,
-        "osm_url": "https://www.openstreetmap.org/node/687085076",
-        "obs_ids": "313664136",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=313664136",
-        "tags": {
-          "circumference": "6.12",
-          "denotation": "natural_monument",
-          "genus": "Platanus",
-          "genus:fr": "Platane",
-          "height": "20",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "name": "Le Roi Platane",
-          "natural": "tree",
-          "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010",
-          "species": "Platanus x hispanica",
-          "species:wikidata": "Q161374",
-          "start_date": "1848",
-          "website": "https://krapooarboricole.wordpress.com/2009/10/14/le-roi-platane-saint-guilhem-le-desert-herault"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.4191454,
-          41.9618284
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 2068757419,
-        "osm_url": "https://www.openstreetmap.org/node/2068757419",
-        "obs_ids": "203168737;310736752",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=203168737,310736752",
-        "tags": {
-          "denotation": "landmark",
-          "description": "Árbol Singular",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "needleleaved",
-          "name": "Ciprés de Silos",
-          "natural": "tree",
-          "ref:inaturalist.org": "310736752",
-          "source": "survey",
-          "species": "Cupressus sempervirens",
-          "website": "https://www.burgos.es/sites/default/files/file/page/catalogo_provincial_de_arboles_singulares_0.pdf",
-          "wikidata": "Q108050576"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          173.0239337,
-          -43.8100798
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 3270091965,
-        "osm_url": "https://www.openstreetmap.org/node/3270091965",
-        "obs_ids": "113697996;177963701;311636171",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=113697996,177963701,311636171",
-        "tags": {
-          "denotation": "natural_monument",
-          "leaf_cycle": "evergreen",
-          "name": "Big Totara",
-          "natural": "tree",
-          "ref:inaturalist.org": "113697996;177963701;311636171"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.8978243,
-          47.8924293
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 4936571587,
-        "osm_url": "https://www.openstreetmap.org/node/4936571587",
-        "obs_ids": "35977555;309459735",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=35977555,309459735",
-        "tags": {
-          "denotation": "natural_monument",
-          "description": "Arbre remarquable",
-          "height": "15",
-          "image": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/e6/49/92/57/8807-41c1-9c56-6835fe22710c.jpg",
-          "image:2": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/a2/68/6b/86/8de7-46d6-be97-745e66554a6c.jpg",
-          "image:3": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/01/42/c7/90/b35a-47ab-a67e-bada9e8c8aa9.jpg",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "name": "Arbre au quarante écus",
-          "natural": "tree",
-          "ref:inaturalist.org": "309459735",
-          "source": "https://www.orleans.fr/que-faire-a-orleans/patrimoine-tourisme/jardin-des-plantes;http://petitjoellem.free.fr/arbres/arbres.html",
-          "species": "Ginkgo biloba",
-          "species:wikidata": "Q43284",
-          "species:wikipedia": "fr:Ginkgo biloba",
-          "tourism": "attraction"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -71.176007,
           -28.4742401
         ]
@@ -12066,28 +12058,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.3300841,
-          47.5861954
+          1.8978243,
+          47.8924293
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 3922273675,
-        "osm_url": "https://www.openstreetmap.org/node/3922273675",
-        "obs_ids": "177545038;242402210;292113521;304485309;306669891",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=177545038,242402210,292113521,304485309,306669891",
+        "osm_id": 4936571587,
+        "osm_url": "https://www.openstreetmap.org/node/4936571587",
+        "obs_ids": "35977555;309459735",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=35977555,309459735",
         "tags": {
-          "diameter_crown": "10m",
-          "genus": "Sequoiadendron",
-          "height": "41.8",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "needleleaved",
-          "name": "Sequoïa géant",
+          "denotation": "natural_monument",
+          "description": "Arbre remarquable",
+          "height": "15",
+          "image": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/e6/49/92/57/8807-41c1-9c56-6835fe22710c.jpg",
+          "image:2": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/a2/68/6b/86/8de7-46d6-be97-745e66554a6c.jpg",
+          "image:3": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/01/42/c7/90/b35a-47ab-a67e-bada9e8c8aa9.jpg",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "name": "Arbre au quarante écus",
           "natural": "tree",
-          "source:height": "IGN Lidar HD - 2024-01-16",
-          "species": "Sequoiadendron giganteum",
-          "species:wikidata": "Q149851",
-          "species:wikipedia": "fr:Séquoia géant"
+          "ref:inaturalist.org": "309459735",
+          "source": "https://www.orleans.fr/que-faire-a-orleans/patrimoine-tourisme/jardin-des-plantes;http://petitjoellem.free.fr/arbres/arbres.html",
+          "species": "Ginkgo biloba",
+          "species:wikidata": "Q43284",
+          "species:wikipedia": "fr:Ginkgo biloba",
+          "tourism": "attraction"
         }
       }
     },
@@ -12302,52 +12299,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.8276715,
-          50.5841129
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 1059057756,
-        "osm_url": "https://www.openstreetmap.org/node/1059057756",
-        "obs_ids": "299148927",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=299148927",
-        "tags": {
-          "addr:city": "Liernu",
-          "addr:postcode": "5310",
-          "addr:street": "Place de Liernu",
-          "alt_name": "Chêne pédonculé",
-          "circumference": "10.31",
-          "clt:criteria": "M",
-          "clt:inscription_date": "1939-04-04",
-          "denotation": "natural_monument",
-          "description": "Plus gros chêne de Belgique et sans doute, le plus vieux. Il serait âgé de plus de 1000 ans.",
-          "genus": "Quercus",
-          "height": "19",
-          "heritage": "4",
-          "heritage:operator": "clt",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "name": "Gros Chêne de Liernu",
-          "nat_name": "Le plus vieux chêne de Belgique",
-          "natural": "tree",
-          "pex:criteria": "M",
-          "pex:inscription_date": "2016-10-06",
-          "ref:clt": "92035-CLT-0003-01",
-          "ref:pex": "92035-PEX-0001-03",
-          "species": "Quercus robur",
-          "taxon": "Quercus robur",
-          "taxon:fr": "Chêne pédonculé",
-          "taxon:nl": "Zomereik",
-          "wikimedia_commons": "File:Gros Chêne de Liernu Eghezee.jpg"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -2.2968438,
           50.7494204
         ]
@@ -12370,6 +12321,36 @@
           "species:wikidata": "Q156944",
           "wikidata": "Q64220923",
           "wikimedia_commons": "File:The Martyrs tree - geograph.org.uk - 1277399.jpg"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3300841,
+          47.5861954
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 3922273675,
+        "osm_url": "https://www.openstreetmap.org/node/3922273675",
+        "obs_ids": "177545038;242402210;292113521;304485309;306669891",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=177545038,242402210,292113521,304485309,306669891",
+        "tags": {
+          "diameter_crown": "10m",
+          "genus": "Sequoiadendron",
+          "height": "41.8",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "needleleaved",
+          "name": "Sequoïa géant",
+          "natural": "tree",
+          "source:height": "IGN Lidar HD - 2024-01-16",
+          "species": "Sequoiadendron giganteum",
+          "species:wikidata": "Q149851",
+          "species:wikipedia": "fr:Séquoia géant"
         }
       }
     },
@@ -12633,6 +12614,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.8276715,
+          50.5841129
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 1059057756,
+        "osm_url": "https://www.openstreetmap.org/node/1059057756",
+        "obs_ids": "299148927",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=299148927",
+        "tags": {
+          "addr:city": "Liernu",
+          "addr:postcode": "5310",
+          "addr:street": "Place de Liernu",
+          "alt_name": "Chêne pédonculé",
+          "circumference": "10.31",
+          "clt:criteria": "M",
+          "clt:inscription_date": "1939-04-04",
+          "denotation": "natural_monument",
+          "description": "Plus gros chêne de Belgique et sans doute, le plus vieux. Il serait âgé de plus de 1000 ans.",
+          "genus": "Quercus",
+          "height": "19",
+          "heritage": "4",
+          "heritage:operator": "clt",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "name": "Gros Chêne de Liernu",
+          "nat_name": "Le plus vieux chêne de Belgique",
+          "natural": "tree",
+          "pex:criteria": "M",
+          "pex:inscription_date": "2016-10-06",
+          "ref:clt": "92035-CLT-0003-01",
+          "ref:pex": "92035-PEX-0001-03",
+          "species": "Quercus robur",
+          "taxon": "Quercus robur",
+          "taxon:fr": "Chêne pédonculé",
+          "taxon:nl": "Zomereik",
+          "wikimedia_commons": "File:Gros Chêne de Liernu Eghezee.jpg"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           32.2605408,
           49.109834
         ]
@@ -12800,34 +12827,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.4182288,
-          -33.9258096
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 13775694719,
-        "osm_url": "https://www.openstreetmap.org/node/13775694719",
-        "obs_ids": "23120231;76498013;153066743;153066744;153071215;153355579;194561183;210089346;294126698;294319856",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=23120231,76498013,153066743,153066744,153071215,153355579,194561183,210089346,294126698,294319856",
-        "tags": {
-          "denotation": "natural_monument",
-          "description": "Labelled as Ficus elastica on the tag, but it appears to be an identification error. See https://www.inaturalist.org/observations/153071215",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "23120231;76498013;153066743;153066744;153071215;153355579;194561183;210089346;294126698;294319856",
-          "species": "Ficus macrophylla",
-          "species:wikidata": "Q1439079",
-          "species:wikipedia": "en:Ficus macrophylla"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -89.1016896,
           30.3669707
         ]
@@ -12958,30 +12957,6 @@
           "species:en": "Copper Beech",
           "tourism": "attraction",
           "wikimedia_commons": "File:The Autograph Tree (a purple-leaved beech) in the walled garden at Coole Park, Co. Galway. - geograph.org.uk - 65154.jpg"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.4178535,
-          45.3291216
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 2498559121,
-        "osm_url": "https://www.openstreetmap.org/node/2498559121/",
-        "obs_ids": "282405473",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=282405473",
-        "tags": {
-          "circumference": "2.38",
-          "genus": "Magnolia",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "broadleaved",
-          "natural": "tree"
         }
       }
     },
@@ -13191,6 +13166,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.4182288,
+          -33.9258096
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 13775694719,
+        "osm_url": "https://www.openstreetmap.org/node/13775694719",
+        "obs_ids": "23120231;76498013;153066743;153066744;153071215;153355579;194561183;210089346;294126698;294319856",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=23120231,76498013,153066743,153066744,153071215,153355579,194561183,210089346,294126698,294319856",
+        "tags": {
+          "denotation": "natural_monument",
+          "description": "Labelled as Ficus elastica on the tag, but it appears to be an identification error. See https://www.inaturalist.org/observations/153071215",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "23120231;76498013;153066743;153066744;153071215;153355579;194561183;210089346;294126698;294319856",
+          "species": "Ficus macrophylla",
+          "species:wikidata": "Q1439079",
+          "species:wikipedia": "en:Ficus macrophylla"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           35.2890235,
           -14.7743826
         ]
@@ -13240,6 +13243,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.4178535,
+          45.3291216
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 2498559121,
+        "osm_url": "https://www.openstreetmap.org/node/2498559121/",
+        "obs_ids": "282405473",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=282405473",
+        "tags": {
+          "circumference": "2.38",
+          "genus": "Magnolia",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "broadleaved",
+          "natural": "tree"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.5899814,
           50.4887889
         ]
@@ -13259,30 +13286,6 @@
           "natural": "tree",
           "species": "Sequoia sempervirens",
           "start_date": "1890"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.4368941,
-          18.4738114
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 5790444000,
-        "osm_url": "https://www.openstreetmap.org/node/5790444000",
-        "obs_ids": "273658627",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=273658627",
-        "tags": {
-          "denotation": "natural_monument",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "name": "Ahuehuete",
-          "natural": "tree"
         }
       }
     },
@@ -13646,29 +13649,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.3751019,
-          42.0407649
+          -97.4368941,
+          18.4738114
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 5646087828,
-        "osm_url": "https://www.openstreetmap.org/node/5646087828",
-        "obs_ids": "70504820;270204591",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=70504820,270204591",
+        "osm_id": 5790444000,
+        "osm_url": "https://www.openstreetmap.org/node/5790444000",
+        "obs_ids": "273658627",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=273658627",
         "tags": {
-          "age": "1000",
           "denotation": "natural_monument",
-          "description": "Prix du Jury au concours français \"arbre de l'année\" en 2011",
-          "leaf_cycle": "evergreen",
+          "leaf_cycle": "deciduous",
           "leaf_type": "broadleaved",
-          "name": "Pistachier lentisque millénaire",
-          "name:co": "U Listincu",
-          "natural": "tree",
-          "ref:inaturalist.org": "70504820;270204591",
-          "species": "Pistacia lentiscus",
-          "species:fr": "Pistachier lentisque",
-          "wikidata": "Q112245689"
+          "name": "Ahuehuete",
+          "natural": "tree"
         }
       }
     },
@@ -13786,32 +13782,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -91.0980656,
-          -0.7873054
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 4068534434,
-        "osm_url": "https://www.openstreetmap.org/node/4068534434",
-        "obs_ids": "128734948;152287733;265406006",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=128734948,152287733,265406006",
-        "tags": {
-          "denotation": "natural_monument",
-          "genus": "Sapindus",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "species": "Sapindus saponaria L.",
-          "species:de": "Seifenbaum",
-          "species:es": "Jaboncillo"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -58.408907,
           -34.5743668
         ]
@@ -13831,6 +13801,37 @@
           "species:wikidata": "Q161116",
           "species:wikipedia": "es:Magnolia grandiflora",
           "website": "https://www.lanacion.com.ar/1525599-el-duelo-botanico-de-sarmiento-y-avellaneda"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.3751019,
+          42.0407649
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 5646087828,
+        "osm_url": "https://www.openstreetmap.org/node/5646087828",
+        "obs_ids": "70504820;270204591",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=70504820,270204591",
+        "tags": {
+          "age": "1000",
+          "denotation": "natural_monument",
+          "description": "Prix du Jury au concours français \"arbre de l'année\" en 2011",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "broadleaved",
+          "name": "Pistachier lentisque millénaire",
+          "name:co": "U Listincu",
+          "natural": "tree",
+          "ref:inaturalist.org": "70504820;270204591",
+          "species": "Pistacia lentiscus",
+          "species:fr": "Pistachier lentisque",
+          "wikidata": "Q112245689"
         }
       }
     },
@@ -14077,6 +14078,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -91.0980656,
+          -0.7873054
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 4068534434,
+        "osm_url": "https://www.openstreetmap.org/node/4068534434",
+        "obs_ids": "128734948;152287733;265406006",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=128734948,152287733,265406006",
+        "tags": {
+          "denotation": "natural_monument",
+          "genus": "Sapindus",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "species": "Sapindus saponaria L.",
+          "species:de": "Seifenbaum",
+          "species:es": "Jaboncillo"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           35.4903087,
           -3.2280116
         ]
@@ -14146,34 +14173,6 @@
           "species": "Sequoia sempervirens",
           "species:fr": "Séquoia à feuilles d'if",
           "species:wikidata": "Q150129"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.1600123,
-          47.9653071
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 12579580576,
-        "osm_url": "https://www.openstreetmap.org/node/12579580576",
-        "obs_ids": "261347419",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=261347419",
-        "tags": {
-          "denotation": "urban",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "261347419",
-          "species": "Platanus × hispanica",
-          "species:fr": "Platane commun",
-          "species:wikidata": "Q161374",
-          "species:wikipedia": "fr:Platane commun"
         }
       }
     },
@@ -14330,38 +14329,6 @@
           "natural": "tree",
           "ref:inaturalist.org": "3454732;258225278",
           "species": "Agathis australis",
-          "tourism": "attraction"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.8385029,
-          49.4170742
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 1371366506,
-        "osm_url": "https://www.openstreetmap.org/node/1371366506",
-        "obs_ids": "191858087;257463251",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=191858087,257463251",
-        "tags": {
-          "circumference": "6",
-          "denotation": "natural_monument",
-          "description": "Tombé le 28/11/2023 (source : https://www.monumentaltrees.com/fr/fra/ardennes/boultauxbois/2800_lacroixauxbois/",
-          "leaf_type": "broadleaved",
-          "monument": "yes",
-          "name": "Le Gros Chêne",
-          "natural": "tree_stump",
-          "ref:inaturalist.org": "191858087;257463251",
-          "species": "Quercus robur",
-          "species:fr": "Chêne pédonculé",
-          "species:wikidata": "Q165145",
-          "species:wikipedia": "fr:Chêne pédonculé",
           "tourism": "attraction"
         }
       }
@@ -14573,6 +14540,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.1600123,
+          47.9653071
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 12579580576,
+        "osm_url": "https://www.openstreetmap.org/node/12579580576",
+        "obs_ids": "261347419",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=261347419",
+        "tags": {
+          "denotation": "urban",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "261347419",
+          "species": "Platanus × hispanica",
+          "species:fr": "Platane commun",
+          "species:wikidata": "Q161374",
+          "species:wikipedia": "fr:Platane commun"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -8.6582004,
           41.1588624
         ]
@@ -14592,6 +14587,38 @@
           "species:wikidata": "Q37083",
           "species:wikipedia": "pt:Oliveira",
           "wikimedia_commons": "File:PORTO - 201408 -2 - 2 (15663529306).jpg"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8385029,
+          49.4170742
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 1371366506,
+        "osm_url": "https://www.openstreetmap.org/node/1371366506",
+        "obs_ids": "191858087;257463251",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=191858087,257463251",
+        "tags": {
+          "circumference": "6",
+          "denotation": "natural_monument",
+          "description": "Tombé le 28/11/2023 (source : https://www.monumentaltrees.com/fr/fra/ardennes/boultauxbois/2800_lacroixauxbois/",
+          "leaf_type": "broadleaved",
+          "monument": "yes",
+          "name": "Le Gros Chêne",
+          "natural": "tree_stump",
+          "ref:inaturalist.org": "191858087;257463251",
+          "species": "Quercus robur",
+          "species:fr": "Chêne pédonculé",
+          "species:wikidata": "Q165145",
+          "species:wikipedia": "fr:Chêne pédonculé",
+          "tourism": "attraction"
         }
       }
     },
@@ -14744,34 +14771,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.1208805,
-          48.5900285
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 12394953895,
-        "osm_url": "https://www.openstreetmap.org/node/12394953895",
-        "obs_ids": "254056592;254056761;254057197;254057460",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=254056592,254056761,254057197,254057460",
-        "tags": {
-          "denotation": "landmark",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "254056592;254056761;254057197;254057460",
-          "species": "Quercus robur",
-          "species:fr": "Chêne pédonculé",
-          "species:wikidata": "Q165145",
-          "species:wikipedia": "fr:Chêne pédonculé"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.1093935,
           48.4361682
         ]
@@ -14876,46 +14875,6 @@
           "species:fr": "Kapokier",
           "species:wikidata": "Q138617",
           "species:wikipedia": "fr:Ceiba pentandra"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.3686755,
-          44.6555107
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 3959233216,
-        "osm_url": "https://www.openstreetmap.org/node/3959233216",
-        "obs_ids": "249490386",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=249490386",
-        "tags": {
-          "circumference": "9,25",
-          "circumference:2014-10": "9.45",
-          "circumference:2020-11": "10.38",
-          "denotation": "natural_monument",
-          "description": "Arbre remarquable, le plus gros d'Europe en 2014",
-          "description:fr": "séquoia à feuilles d'if",
-          "genus": "Sequoia",
-          "height": "53.5",
-          "height:2014-07": "53.5",
-          "historic": "yes",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "needleleaved",
-          "name": "Séquoia Luizet",
-          "natural": "tree",
-          "source": "http://lestetardsarboricoles.fr/wordpress/2014/10/24/sempervirens-se-prend-giganteum-vals-les-bains-ardeche/",
-          "source:height:2014-07": "théodolite à visée laser",
-          "species": "Sequoia sempervirens",
-          "species:wikidata": "Q150129",
-          "species:wikipedia": "fr:Sequoia sempervirens",
-          "start_date": "1868",
-          "tourism": "yes"
         }
       }
     },
@@ -15131,6 +15090,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.1208805,
+          48.5900285
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 12394953895,
+        "osm_url": "https://www.openstreetmap.org/node/12394953895",
+        "obs_ids": "254056592;254056761;254057197;254057460",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=254056592,254056761,254057197,254057460",
+        "tags": {
+          "denotation": "landmark",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "254056592;254056761;254057197;254057460",
+          "species": "Quercus robur",
+          "species:fr": "Chêne pédonculé",
+          "species:wikidata": "Q165145",
+          "species:wikipedia": "fr:Chêne pédonculé"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.9570925,
           50.0627906
         ]
@@ -15186,6 +15173,46 @@
           "species": "Sequoia sempervirens",
           "species:fr": "Séquoia à feuilles d'if",
           "species:wikidata": "Q150129"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3686755,
+          44.6555107
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 3959233216,
+        "osm_url": "https://www.openstreetmap.org/node/3959233216",
+        "obs_ids": "249490386",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=249490386",
+        "tags": {
+          "circumference": "9,25",
+          "circumference:2014-10": "9.45",
+          "circumference:2020-11": "10.38",
+          "denotation": "natural_monument",
+          "description": "Arbre remarquable, le plus gros d'Europe en 2014",
+          "description:fr": "séquoia à feuilles d'if",
+          "genus": "Sequoia",
+          "height": "53.5",
+          "height:2014-07": "53.5",
+          "historic": "yes",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "needleleaved",
+          "name": "Séquoia Luizet",
+          "natural": "tree",
+          "source": "http://lestetardsarboricoles.fr/wordpress/2014/10/24/sempervirens-se-prend-giganteum-vals-les-bains-ardeche/",
+          "source:height:2014-07": "théodolite à visée laser",
+          "species": "Sequoia sempervirens",
+          "species:wikidata": "Q150129",
+          "species:wikipedia": "fr:Sequoia sempervirens",
+          "start_date": "1868",
+          "tourism": "yes"
         }
       }
     },
@@ -15351,32 +15378,6 @@
           "species": "Quercus palustris",
           "species:wikidata": "Q161253",
           "species:wikipedia": "fr:Chêne des marais"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.066037,
-          48.4305887
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 12282446264,
-        "osm_url": "https://www.openstreetmap.org/node/12282446264",
-        "obs_ids": "248486004",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=248486004",
-        "tags": {
-          "denotation": "urban",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "species": "Platanus × hispanica",
-          "species:wikidata": "Q161374",
-          "species:wikipedia": "fr:Platane commun"
         }
       }
     },
@@ -15717,27 +15718,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.9857433,
-          54.1887767
+          0.066037,
+          48.4305887
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 13106142301,
-        "osm_url": "https://www.openstreetmap.org/node/13106142301",
-        "obs_ids": "243336761",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=243336761",
+        "osm_id": 12282446264,
+        "osm_url": "https://www.openstreetmap.org/node/12282446264",
+        "obs_ids": "248486004",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=248486004",
         "tags": {
-          "denotation": "natural_monument",
+          "denotation": "urban",
           "leaf_cycle": "deciduous",
           "leaf_type": "broadleaved",
-          "name": "The Holker Great Lime",
           "natural": "tree",
-          "note": "https://www.monumentaltrees.com/en/gbr/england/cumbria/37118_holkerhallandgardens/",
-          "ref:GB:ancient_tree_inventory": "11167",
-          "species": "Tilia × europaea",
-          "wikidata": "Q64220933",
-          "wikimedia_commons": "File:The Great Holker Lime at Holker Hall - geograph.org.uk - 271197.jpg"
+          "species": "Platanus × hispanica",
+          "species:wikidata": "Q161374",
+          "species:wikipedia": "fr:Platane commun"
         }
       }
     },
@@ -15763,6 +15761,41 @@
           "name": "Chêne à l'Ermite",
           "natural": "tree",
           "tourism": "yes"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8156269,
+          52.2440165
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 1755387048,
+        "osm_url": "https://www.openstreetmap.org/node/1755387048",
+        "obs_ids": "232045516;234524675",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=232045516,234524675",
+        "tags": {
+          "denotation": "natural_monument",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "mapillary": "1666976537925394",
+          "name": "Kaiser-Lothar-Linde",
+          "natural": "tree",
+          "protect_class": "7",
+          "protected": "yes",
+          "ref": "ND HE 4",
+          "source:ref": "Interaktiver Landschaftsplan Königslutter",
+          "species": "Tilia platyphyllos",
+          "species:de": "Sommer-Linde",
+          "species:wikidata": "Q156831",
+          "wikidata": "Q1721534",
+          "wikimedia_commons": "Category:Kaiser-Lothar-Linde_(Königslutter)",
+          "wikipedia": "de:Kaiser-Lothar-Linde"
         }
       }
     },
@@ -15857,30 +15890,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.0541917,
-          26.934728
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 5895219394,
-        "osm_url": "https://www.openstreetmap.org/node/5895219394",
-        "obs_ids": "26976350;26976377;55182972;57941507;103753338;112609523;194787871;232692519",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=26976350,26976377,55182972,57941507,103753338,112609523,194787871,232692519",
-        "tags": {
-          "denotation": "natural_monument",
-          "genus": "Ficus",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "112609523"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.6322009,
           48.7666573
         ]
@@ -15966,27 +15975,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.8071678,
-          45.4859057
+          -2.9857433,
+          54.1887767
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 10694411916,
-        "osm_url": "https://www.openstreetmap.org/node/10694411916",
-        "obs_ids": "232965789",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=232965789",
+        "osm_id": 13106142301,
+        "osm_url": "https://www.openstreetmap.org/node/13106142301",
+        "obs_ids": "243336761",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=243336761",
         "tags": {
           "denotation": "natural_monument",
-          "genus": "Quercus",
           "leaf_cycle": "deciduous",
           "leaf_type": "broadleaved",
+          "name": "The Holker Great Lime",
           "natural": "tree",
-          "ref:inaturalist.org": "232965789",
-          "species": "Quercus garryana",
-          "species:wikidata": "Q2029492",
-          "species:wikipedia": "en:Quercus garryana",
-          "taxon:en": "Oregon White Oak"
+          "note": "https://www.monumentaltrees.com/en/gbr/england/cumbria/37118_holkerhallandgardens/",
+          "ref:GB:ancient_tree_inventory": "11167",
+          "species": "Tilia × europaea",
+          "wikidata": "Q64220933",
+          "wikimedia_commons": "File:The Great Holker Lime at Holker Hall - geograph.org.uk - 271197.jpg"
         }
       }
     },
@@ -16014,28 +16023,6 @@
           "species": "Platanus orientalis",
           "species:wikidata": "Q161105",
           "species:wikipedia": "fr:Platane d'Orient"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.028561,
-          45.2544463
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 3695865876,
-        "osm_url": "https://www.openstreetmap.org/node/3695865876",
-        "obs_ids": "222781206;223361621",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=222781206,223361621",
-        "tags": {
-          "denotation": "natural_monument",
-          "name": "Cèdre du Liban",
-          "natural": "tree"
         }
       }
     },
@@ -16096,6 +16083,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -82.0541917,
+          26.934728
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 5895219394,
+        "osm_url": "https://www.openstreetmap.org/node/5895219394",
+        "obs_ids": "26976350;26976377;55182972;57941507;103753338;112609523;194787871;232692519",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=26976350,26976377,55182972,57941507,103753338,112609523,194787871,232692519",
+        "tags": {
+          "denotation": "natural_monument",
+          "genus": "Ficus",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "112609523"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -149.6685769,
           68.0324367
         ]
@@ -16125,29 +16136,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.2088199,
-          44.6629324
+          -122.8071678,
+          45.4859057
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 11663149436,
-        "osm_url": "https://www.openstreetmap.org/node/11663149436",
-        "obs_ids": "224135803",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=224135803",
+        "osm_id": 10694411916,
+        "osm_url": "https://www.openstreetmap.org/node/10694411916",
+        "obs_ids": "232965789",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=232965789",
         "tags": {
-          "alt_name": "Châtaignier de Chastel-Arnaud",
           "denotation": "natural_monument",
-          "height": "9.90",
+          "genus": "Quercus",
           "leaf_cycle": "deciduous",
           "leaf_type": "broadleaved",
-          "name": "Châtaignier des Bellieux",
           "natural": "tree",
-          "ref:inaturalist.org": "224135803",
-          "species": "Castanea sativa",
-          "species:fr": "Châtaignier commun",
-          "species:wikidata": "Q22699",
-          "species:wikipedia": "fr:Castanea sativa"
+          "ref:inaturalist.org": "232965789",
+          "species": "Quercus garryana",
+          "species:wikidata": "Q2029492",
+          "species:wikipedia": "en:Quercus garryana",
+          "taxon:en": "Oregon White Oak"
         }
       }
     },
@@ -16321,6 +16330,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.028561,
+          45.2544463
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 3695865876,
+        "osm_url": "https://www.openstreetmap.org/node/3695865876",
+        "obs_ids": "222781206;223361621",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=222781206,223361621",
+        "tags": {
+          "denotation": "natural_monument",
+          "name": "Cèdre du Liban",
+          "natural": "tree"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.1819919,
           41.4048154
         ]
@@ -16377,35 +16408,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.1775123,
-          41.7542627
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 8433054667,
-        "osm_url": "https://www.openstreetmap.org/node/8433054667",
-        "obs_ids": "195097488;213718551",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=195097488,213718551",
-        "tags": {
-          "circumference": "12.40",
-          "denotation": "natural_monument",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "195097488;213718551",
-          "species": "Castanea sativa",
-          "species:fr": "Châtaignier commun",
-          "species:wikidata": "Q22699",
-          "wikimedia_commons": "File:Châtaignier_remarquable_de_Zonza.jpg"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.7087096,
           40.4249262
         ]
@@ -16451,6 +16453,37 @@
           "natural": "tree",
           "species": "Quercus ilex",
           "species:wikidata": "Q218155"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.2088199,
+          44.6629324
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 11663149436,
+        "osm_url": "https://www.openstreetmap.org/node/11663149436",
+        "obs_ids": "224135803",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=224135803",
+        "tags": {
+          "alt_name": "Châtaignier de Chastel-Arnaud",
+          "denotation": "natural_monument",
+          "height": "9.90",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "name": "Châtaignier des Bellieux",
+          "natural": "tree",
+          "ref:inaturalist.org": "224135803",
+          "species": "Castanea sativa",
+          "species:fr": "Châtaignier commun",
+          "species:wikidata": "Q22699",
+          "species:wikipedia": "fr:Castanea sativa"
         }
       }
     },
@@ -16517,32 +16550,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          151.3843699,
-          -33.5213557
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 13947250503,
-        "osm_url": "https://www.openstreetmap.org/node/13947250503",
-        "obs_ids": "125741865;215160154",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=125741865,215160154",
-        "tags": {
-          "denotation": "landmark",
-          "fixme": "exact position ?",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "348802161",
-          "species": "Angophora costata",
-          "species:wikidata": "Q4564056"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -15.4218532,
           28.0979943
         ]
@@ -16596,51 +16603,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.5135291,
-          54.6090388
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 1792679640,
-        "osm_url": "https://www.openstreetmap.org/node/1792679640",
-        "obs_ids": "203383845",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=203383845",
-        "tags": {
-          "circumference": "5.4",
-          "crfop:inscription_date": "1972-10-10",
-          "denotation": "natural_monument",
-          "genus": "Fraxinus",
-          "height": "19",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "name": "Mściwój",
-          "natural": "tree",
-          "note": "obwód 462 i 520cm",
-          "opening_hours": "24/7",
-          "protected": "yes",
-          "ref": "296",
-          "ref:CRFOP": "95323",
-          "ref:gid": "104770",
-          "ref:inspire": "PL.ZIPOP.1393.PP.2211052.7127",
-          "species": "Fraxinus excelsior",
-          "species:pl": "Jesion wyniosły",
-          "species:wikidata": "Q156907",
-          "species:wikipedia": "pl:Jesion wyniosły",
-          "start_date": "~1760s",
-          "taxon": "Fraxinus excelsior",
-          "taxon:genus:en": "Ash",
-          "taxon:genus:pl": "Jesion",
-          "taxon:pl": "Jesion wyniosły",
-          "website": "https://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.2211052.7127"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.0044448,
           53.5546053
         ]
@@ -16665,25 +16627,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.590355,
-          43.2152206
+          9.1775123,
+          41.7542627
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 6068989352,
-        "osm_url": "https://www.openstreetmap.org/node/6068989352",
-        "obs_ids": "204007931",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=204007931",
+        "osm_id": 8433054667,
+        "osm_url": "https://www.openstreetmap.org/node/8433054667",
+        "obs_ids": "195097488;213718551",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=195097488,213718551",
         "tags": {
+          "circumference": "12.40",
           "denotation": "natural_monument",
-          "leaf_type": "needleleaved",
-          "loc_name": "Tejo",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
           "natural": "tree",
-          "ref:inaturalist.org": "204007931",
-          "species": "Taxus baccata",
-          "species:de": "Eibe",
-          "species:wikidata": "Q179729"
+          "ref:inaturalist.org": "195097488;213718551",
+          "species": "Castanea sativa",
+          "species:fr": "Châtaignier commun",
+          "species:wikidata": "Q22699",
+          "wikimedia_commons": "File:Châtaignier_remarquable_de_Zonza.jpg"
         }
       }
     },
@@ -16772,6 +16736,32 @@
           "species": "Arcoa gonavensis",
           "species:wikidata": "Q15501908",
           "species:wikipedia": "en:Arcoa gonavensis"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.3843699,
+          -33.5213557
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 13947250503,
+        "osm_url": "https://www.openstreetmap.org/node/13947250503",
+        "obs_ids": "125741865;215160154",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=125741865,215160154",
+        "tags": {
+          "denotation": "landmark",
+          "fixme": "exact position ?",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "348802161",
+          "species": "Angophora costata",
+          "species:wikidata": "Q4564056"
         }
       }
     },
@@ -16891,6 +16881,51 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.5135291,
+          54.6090388
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 1792679640,
+        "osm_url": "https://www.openstreetmap.org/node/1792679640",
+        "obs_ids": "203383845",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=203383845",
+        "tags": {
+          "circumference": "5.4",
+          "crfop:inscription_date": "1972-10-10",
+          "denotation": "natural_monument",
+          "genus": "Fraxinus",
+          "height": "19",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "name": "Mściwój",
+          "natural": "tree",
+          "note": "obwód 462 i 520cm",
+          "opening_hours": "24/7",
+          "protected": "yes",
+          "ref": "296",
+          "ref:CRFOP": "95323",
+          "ref:gid": "104770",
+          "ref:inspire": "PL.ZIPOP.1393.PP.2211052.7127",
+          "species": "Fraxinus excelsior",
+          "species:pl": "Jesion wyniosły",
+          "species:wikidata": "Q156907",
+          "species:wikipedia": "pl:Jesion wyniosły",
+          "start_date": "~1760s",
+          "taxon": "Fraxinus excelsior",
+          "taxon:genus:en": "Ash",
+          "taxon:genus:pl": "Jesion",
+          "taxon:pl": "Jesion wyniosły",
+          "website": "https://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.2211052.7127"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           178.367001,
           -37.6325486
         ]
@@ -16988,6 +17023,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.590355,
+          43.2152206
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 6068989352,
+        "osm_url": "https://www.openstreetmap.org/node/6068989352",
+        "obs_ids": "204007931",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=204007931",
+        "tags": {
+          "denotation": "natural_monument",
+          "leaf_type": "needleleaved",
+          "loc_name": "Tejo",
+          "natural": "tree",
+          "ref:inaturalist.org": "204007931",
+          "species": "Taxus baccata",
+          "species:de": "Eibe",
+          "species:wikidata": "Q179729"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -70.6418571,
           19.1210314
         ]
@@ -17038,32 +17100,6 @@
           "species:fr": "Platane commun",
           "species:wikidata": "Q161374",
           "start_date": "~1780"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -156.5347281,
-          20.8834377
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 13906732871,
-        "osm_url": "https://www.openstreetmap.org/node/13906732871",
-        "obs_ids": "161395279;195996920;199324321",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=161395279,195996920,199324321",
-        "tags": {
-          "denotation": "landmark",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "199324321",
-          "species": "Ficus benghalensis",
-          "species:wikidata": "Q1405636"
         }
       }
     },
@@ -17128,32 +17164,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          174.0016337,
-          -41.2956848
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 14456449588,
-        "osm_url": "https://www.openstreetmap.org/node/14456449588",
-        "obs_ids": "1010167;199536169",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=1010167,199536169",
-        "tags": {
-          "denotation": "natural_monument",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "needleleaved",
-          "natural": "tree",
-          "species": "Sequoiadendron giganteum",
-          "species:wikidata": "Q149851",
-          "species:wikipedia": "fr:Séquoia géant"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           7.0147297,
           45.1424585
         ]
@@ -17178,35 +17188,6 @@
           "species:it": "Castagno",
           "species:wikidata": "Q22699",
           "wikimedia_commons": "File:Castagno di Giaglione.jpg"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.740244,
-          45.5860567
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 5803910238,
-        "osm_url": "https://www.openstreetmap.org/node/5803910238",
-        "obs_ids": "195104130",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=195104130",
-        "tags": {
-          "circumference": "9.80",
-          "denotation": "natural_monument",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "needleleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "195104130",
-          "species": "Sequoiadendron giganteum",
-          "species:fr": "Séquoia géant",
-          "species:wikidata": "Q149851",
-          "species:wikipedia": "fr:Séquoia géant"
         }
       }
     },
@@ -17400,6 +17381,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -156.5347281,
+          20.8834377
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 13906732871,
+        "osm_url": "https://www.openstreetmap.org/node/13906732871",
+        "obs_ids": "161395279;195996920;199324321",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=161395279,195996920,199324321",
+        "tags": {
+          "denotation": "landmark",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "199324321",
+          "species": "Ficus benghalensis",
+          "species:wikidata": "Q1405636"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -117.7505667,
           33.7950621
         ]
@@ -17425,16 +17432,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          174.0028682,
-          -41.2961174
+          174.0016337,
+          -41.2956848
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 14456449587,
-        "osm_url": "https://www.openstreetmap.org/node/14456449587",
-        "obs_ids": "1836434;195038406",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=1836434,195038406",
+        "osm_id": 14456449588,
+        "osm_url": "https://www.openstreetmap.org/node/14456449588",
+        "obs_ids": "1010167;199536169",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=1010167,199536169",
         "tags": {
           "denotation": "natural_monument",
           "leaf_cycle": "evergreen",
@@ -17475,6 +17482,35 @@
           "species:wikidata": "Q916650",
           "species:wikipedia": "en:Afrocarpus falcatus",
           "tourism": "attraction"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.740244,
+          45.5860567
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 5803910238,
+        "osm_url": "https://www.openstreetmap.org/node/5803910238",
+        "obs_ids": "195104130",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=195104130",
+        "tags": {
+          "circumference": "9.80",
+          "denotation": "natural_monument",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "needleleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "195104130",
+          "species": "Sequoiadendron giganteum",
+          "species:fr": "Séquoia géant",
+          "species:wikidata": "Q149851",
+          "species:wikipedia": "fr:Séquoia géant"
         }
       }
     },
@@ -17528,35 +17564,6 @@
           "wikidata": "Q25613240",
           "wikimedia_commons": "Category:Treaty Tree",
           "wikipedia": "en:Treaty Tree"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.4587222,
-          37.1586667
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 9447131898,
-        "osm_url": "https://www.openstreetmap.org/node/9447131898",
-        "obs_ids": "187081959",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=187081959",
-        "tags": {
-          "denotation": "natural_monument",
-          "historic": "tree",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "broadleaved",
-          "name": "Oliveira Milenar",
-          "natural": "tree",
-          "ref:inaturalist.org": "187081959",
-          "species": "Olea europaea",
-          "species:wikidata": "Q37083",
-          "species:wikipedia": "pt:Oliveira"
         }
       }
     },
@@ -17683,19 +17690,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -16.2514226,
-          28.4688721
+          174.0028682,
+          -41.2961174
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 14454182354,
-        "osm_url": "https://www.openstreetmap.org/node/14454182354",
-        "obs_ids": "135557852;135557855;186328155",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=135557852,135557855,186328155",
+        "osm_id": 14456449587,
+        "osm_url": "https://www.openstreetmap.org/node/14456449587",
+        "obs_ids": "1836434;195038406",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=1836434,195038406",
         "tags": {
+          "denotation": "natural_monument",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "needleleaved",
           "natural": "tree",
-          "species": "Adansonia digitata"
+          "species": "Sequoiadendron giganteum",
+          "species:wikidata": "Q149851",
+          "species:wikipedia": "fr:Séquoia géant"
         }
       }
     },
@@ -17730,39 +17742,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.8767683,
-          51.1923499
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 1305571046,
-        "osm_url": "https://www.openstreetmap.org/node/1305571046",
-        "obs_ids": "174435683",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=174435683",
-        "tags": {
-          "denotation": "natural_monument",
-          "description": "Naturdenkmal im Burgenlandkreis: Ginkgo im Schlosshof Goseck",
-          "genus": "Ginkgo",
-          "genus:de": "Fächerbaum",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "name": "Ginkgo im Schlosshof",
-          "natural": "tree",
-          "ref:baumkunde": "https://www.baumkunde.de/baumregister/2461-ginkgo_im_schlosshof_goseck/",
-          "ref:monumentaltrees": "https://www.monumentaltrees.com/de/deu/sachsenanhalt/burgenland/13153_schlosshof/25358/",
-          "species": "Ginkgo biloba",
-          "species:de": "Fächerbaum",
-          "wikidata": "Q125580994",
-          "wikimedia_commons": "Category:Naturdenkmal Ginkgo im Schlosshof (Goseck)"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           94.4024217,
           29.6228457
         ]
@@ -17786,35 +17765,6 @@
           "species:wikidata": "Q138685888",
           "tourism": "viewpoint",
           "wikipedia": "en:King Cypress"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.3106225,
-          42.7594583
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 5517182851,
-        "osm_url": "https://www.openstreetmap.org/node/5517182851",
-        "obs_ids": "16021605;174899989",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=16021605,174899989",
-        "tags": {
-          "denotation": "natural_monument",
-          "diameter_crown": "32",
-          "genus": "Pinus",
-          "height": "23",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "needleleaved",
-          "name": "Pinone di Lacona",
-          "natural": "tree",
-          "species": "Pinus pinea",
-          "species:wikidata": "Q106094"
         }
       }
     },
@@ -17937,6 +17887,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -8.4587222,
+          37.1586667
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 9447131898,
+        "osm_url": "https://www.openstreetmap.org/node/9447131898",
+        "obs_ids": "187081959",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=187081959",
+        "tags": {
+          "denotation": "natural_monument",
+          "historic": "tree",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "broadleaved",
+          "name": "Oliveira Milenar",
+          "natural": "tree",
+          "ref:inaturalist.org": "187081959",
+          "species": "Olea europaea",
+          "species:wikidata": "Q37083",
+          "species:wikipedia": "pt:Oliveira"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -122.3193734,
           48.4594323
         ]
@@ -18005,6 +17984,60 @@
         "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=175401932",
         "tags": {
           "natural": "tree"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.2514226,
+          28.4688721
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 14454182354,
+        "osm_url": "https://www.openstreetmap.org/node/14454182354",
+        "obs_ids": "135557852;135557855;186328155",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=135557852,135557855,186328155",
+        "tags": {
+          "natural": "tree",
+          "species": "Adansonia digitata"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.8767683,
+          51.1923499
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 1305571046,
+        "osm_url": "https://www.openstreetmap.org/node/1305571046",
+        "obs_ids": "174435683",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=174435683",
+        "tags": {
+          "denotation": "natural_monument",
+          "description": "Naturdenkmal im Burgenlandkreis: Ginkgo im Schlosshof Goseck",
+          "genus": "Ginkgo",
+          "genus:de": "Fächerbaum",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "name": "Ginkgo im Schlosshof",
+          "natural": "tree",
+          "ref:baumkunde": "https://www.baumkunde.de/baumregister/2461-ginkgo_im_schlosshof_goseck/",
+          "ref:monumentaltrees": "https://www.monumentaltrees.com/de/deu/sachsenanhalt/burgenland/13153_schlosshof/25358/",
+          "species": "Ginkgo biloba",
+          "species:de": "Fächerbaum",
+          "wikidata": "Q125580994",
+          "wikimedia_commons": "Category:Naturdenkmal Ginkgo im Schlosshof (Goseck)"
         }
       }
     },
@@ -18127,6 +18160,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.3106225,
+          42.7594583
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 5517182851,
+        "osm_url": "https://www.openstreetmap.org/node/5517182851",
+        "obs_ids": "16021605;174899989",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=16021605,174899989",
+        "tags": {
+          "denotation": "natural_monument",
+          "diameter_crown": "32",
+          "genus": "Pinus",
+          "height": "23",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "needleleaved",
+          "name": "Pinone di Lacona",
+          "natural": "tree",
+          "species": "Pinus pinea",
+          "species:wikidata": "Q106094"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           116.882189,
           -20.7644368
         ]
@@ -18158,33 +18220,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.448889,
-          43.5948823
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 11751667861,
-        "osm_url": "https://www.openstreetmap.org/node/11751667861/",
-        "obs_ids": "157660082",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=157660082",
-        "tags": {
-          "check_date:diameter": "2024-03",
-          "diameter": "0.74 m",
-          "genus": "Ginkgo",
-          "natural": "tree",
-          "source": "Data Toulouse Métropole",
-          "source:date": "2024-03",
-          "species": "Ginkgo biloba",
-          "species:wikidata": "Q43284"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -71.8217582,
           -41.0099206
         ]
@@ -18204,32 +18239,6 @@
           "natural": "tree",
           "ref:inaturalist.org": "69612090;172572384",
           "species": "Fitzroya cupressoides"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.8981441,
-          13.4297997
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 12633097652,
-        "osm_url": "https://www.openstreetmap.org/node/12633097652",
-        "obs_ids": "13388763;39778157;69571590;80730277;91184079;146425991;155213745",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=13388763,39778157,69571590,80730277,91184079,146425991,155213745",
-        "tags": {
-          "denotation": "natural_monument",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "13388763;146425991;155213745;39778157;69571590;80730277;91184079",
-          "species": "Tetrameles nudiflora",
-          "species:wikidata": "Q3236759"
         }
       }
     },
@@ -18448,65 +18457,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.191497,
-          -12.037262
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 3960669083,
-        "osm_url": "https://www.openstreetmap.org/node/3960669083",
-        "obs_ids": "54317899;88611540;150198914",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=54317899,88611540,150198914",
-        "tags": {
-          "denotation": "natural_monument",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "name": "Ceiba",
-          "natural": "tree",
-          "ref:inaturalist.org": "150198914",
-          "source": "GPS",
-          "species": "Ceiba pentandra",
-          "species:wikidata": "Q138617"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.7521689,
-          48.5804518
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 10161981998,
-        "osm_url": "https://www.openstreetmap.org/node/10161981998",
-        "obs_ids": "150073430",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=150073430",
-        "tags": {
-          "circumference": "5.84336",
-          "diameter_crown": "30",
-          "genus": "Platanus",
-          "height": "23",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref": "16469",
-          "source": "data.strasbourg.eu - patrimoine_arbore",
-          "source:date": "2022-01-02",
-          "species": "Platanus × hispanica",
-          "species:wikidata": "Q24853030"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -68.2119376,
           12.1733299
         ]
@@ -18523,6 +18473,33 @@
           "natural": "tree",
           "species": "Conocarpus erectus",
           "species:wikidata": "Q2520560"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.448889,
+          43.5948823
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 11751667861,
+        "osm_url": "https://www.openstreetmap.org/node/11751667861/",
+        "obs_ids": "157660082",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=157660082",
+        "tags": {
+          "check_date:diameter": "2024-03",
+          "diameter": "0.74 m",
+          "genus": "Ginkgo",
+          "natural": "tree",
+          "source": "Data Toulouse Métropole",
+          "source:date": "2024-03",
+          "species": "Ginkgo biloba",
+          "species:wikidata": "Q43284"
         }
       }
     },
@@ -18592,6 +18569,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.8981441,
+          13.4297997
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 12633097652,
+        "osm_url": "https://www.openstreetmap.org/node/12633097652",
+        "obs_ids": "13388763;39778157;69571590;80730277;91184079;146425991;155213745",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=13388763,39778157,69571590,80730277,91184079,146425991,155213745",
+        "tags": {
+          "denotation": "natural_monument",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "13388763;146425991;155213745;39778157;69571590;80730277;91184079",
+          "species": "Tetrameles nudiflora",
+          "species:wikidata": "Q3236759"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.9937145,
           48.8606261
         ]
@@ -18613,33 +18616,6 @@
           "species": "Morus nigra",
           "species:wikidata": "Q161040",
           "species:wikipedia": "fr:Mûrier noir"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.6521222,
-          49.9557446
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 2198052032,
-        "osm_url": "https://www.openstreetmap.org/node/2198052032",
-        "obs_ids": "141365761",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=141365761",
-        "tags": {
-          "denotation": "landmark",
-          "image": "https://www.inaturalist.org/photos/242159733",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "141365761",
-          "species": "Quercus robur",
-          "species:wikidata": "Q165145"
         }
       }
     },
@@ -18676,34 +18652,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.3998502,
-          52.5160713
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 2951318080,
-        "osm_url": "https://www.openstreetmap.org/node/2951318080",
-        "obs_ids": "141486356",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=141486356",
-        "tags": {
-          "diameter_crown": "10",
-          "genus": "Quercus",
-          "genus:de": "Eiche",
-          "height": "18",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "species:wikidata": "Q33036816",
-          "start_date": "1898"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           1.427076,
           39.0476937
         ]
@@ -18730,6 +18678,34 @@
           "species:wikidata": "Q106094",
           "species:wikipedia": "es:Pinus pinea",
           "website": "https://ca.wikipedia.org/wiki/Llista_d%27arbres_singulars_de_les_Illes_Balears"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.191497,
+          -12.037262
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 3960669083,
+        "osm_url": "https://www.openstreetmap.org/node/3960669083",
+        "obs_ids": "54317899;88611540;150198914",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=54317899,88611540,150198914",
+        "tags": {
+          "denotation": "natural_monument",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "name": "Ceiba",
+          "natural": "tree",
+          "ref:inaturalist.org": "150198914",
+          "source": "GPS",
+          "species": "Ceiba pentandra",
+          "species:wikidata": "Q138617"
         }
       }
     },
@@ -18803,6 +18779,37 @@
           "taxon:wikidata": "Q162822",
           "taxon:wikipedia": "es:Eucalyptus camaldulensis",
           "traffic_calming": "island"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.7521689,
+          48.5804518
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 10161981998,
+        "osm_url": "https://www.openstreetmap.org/node/10161981998",
+        "obs_ids": "150073430",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=150073430",
+        "tags": {
+          "circumference": "5.84336",
+          "diameter_crown": "30",
+          "genus": "Platanus",
+          "height": "23",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "ref": "16469",
+          "source": "data.strasbourg.eu - patrimoine_arbore",
+          "source:date": "2022-01-02",
+          "species": "Platanus × hispanica",
+          "species:wikidata": "Q24853030"
         }
       }
     },
@@ -18962,6 +18969,61 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.6521222,
+          49.9557446
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 2198052032,
+        "osm_url": "https://www.openstreetmap.org/node/2198052032",
+        "obs_ids": "141365761",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=141365761",
+        "tags": {
+          "denotation": "landmark",
+          "image": "https://www.inaturalist.org/photos/242159733",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "ref:inaturalist.org": "141365761",
+          "species": "Quercus robur",
+          "species:wikidata": "Q165145"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3998502,
+          52.5160713
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 2951318080,
+        "osm_url": "https://www.openstreetmap.org/node/2951318080",
+        "obs_ids": "141486356",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=141486356",
+        "tags": {
+          "diameter_crown": "10",
+          "genus": "Quercus",
+          "genus:de": "Eiche",
+          "height": "18",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "species:wikidata": "Q33036816",
+          "start_date": "1898"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.0369679,
           36.9989497
         ]
@@ -18978,32 +19040,6 @@
           "denotation": "natural_monument",
           "name": "Olivier millénaire",
           "natural": "tree"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          103.8309768,
-          1.3325752
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 6718565803,
-        "osm_url": "https://www.openstreetmap.org/node/6718565803",
-        "obs_ids": "24164872;134574763",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=24164872,134574763",
-        "tags": {
-          "circumference": "30",
-          "height": "37.8",
-          "heritage": "yes",
-          "natural": "tree",
-          "ref": "HT 2009-174",
-          "species": "Ficus kurzii",
-          "species:en": "Burmese Banyan"
         }
       }
     },
@@ -19054,38 +19090,6 @@
           "natural": "tree",
           "ref:inaturalist.org": "140245134",
           "species": "Ficus sycomorus"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          118.4018245,
-          -21.2848643
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 11161994590,
-        "osm_url": "https://www.openstreetmap.org/node/11161994590",
-        "obs_ids": "134957937",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=134957937",
-        "tags": {
-          "age": "young",
-          "denotation": "garden",
-          "genus": "Adansonia",
-          "height": "7",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "object:city": "Yandeyarra",
-          "object:street": "Seventh Street",
-          "ref:inaturalist.org": "134957937",
-          "species": "Adansonia gregorii",
-          "species:en": "Baob",
-          "species:es": "Baobab"
         }
       }
     },
@@ -19177,26 +19181,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          84.991163,
-          24.6959233
+          103.8309768,
+          1.3325752
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 3205794908,
-        "osm_url": "https://www.openstreetmap.org/node/3205794908",
-        "obs_ids": "114153526;114153529;124483714",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=114153526,114153529,124483714",
+        "osm_id": 6718565803,
+        "osm_url": "https://www.openstreetmap.org/node/6718565803",
+        "obs_ids": "24164872;134574763",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=24164872,134574763",
         "tags": {
-          "denotation": "natural_monument",
-          "leaf_type": "broadleaved",
-          "name": "Bodhi Tree",
+          "circumference": "30",
+          "height": "37.8",
+          "heritage": "yes",
           "natural": "tree",
-          "ref:inaturalist.org": "114153526;114153529;124483714",
-          "species": "Ficus religiosa",
-          "species:wikidata": "Q3071706",
-          "wikidata": "Q321437",
-          "wikipedia": "en:Bodhi tree"
+          "ref": "HT 2009-174",
+          "species": "Ficus kurzii",
+          "species:en": "Burmese Banyan"
         }
       }
     },
@@ -19326,6 +19328,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          118.4018245,
+          -21.2848643
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 11161994590,
+        "osm_url": "https://www.openstreetmap.org/node/11161994590",
+        "obs_ids": "134957937",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=134957937",
+        "tags": {
+          "age": "young",
+          "denotation": "garden",
+          "genus": "Adansonia",
+          "height": "7",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "object:city": "Yandeyarra",
+          "object:street": "Seventh Street",
+          "ref:inaturalist.org": "134957937",
+          "species": "Adansonia gregorii",
+          "species:en": "Baob",
+          "species:es": "Baobab"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -98.2151691,
           19.0398824
         ]
@@ -19393,41 +19427,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.8546046,
-          29.6372496
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 13141155285,
-        "osm_url": "https://www.openstreetmap.org/node/13141155285",
-        "obs_ids": "36873697;114153554;125763368",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=36873697,114153554,125763368",
-        "tags": {
-          "age": "mature",
-          "circumference": "8.30",
-          "denotation": "garden",
-          "diameter": "2641",
-          "genus": "Cedrus",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "needleleaved",
-          "monument": "tree",
-          "natural": "tree",
-          "object:city": "Jageshwar",
-          "panoramax": "68225d29-6bb8-4031-904a-1b2333837cf5",
-          "species": "Cedrus deodara",
-          "species:es": "Cedro de la India",
-          "start_date": "1125",
-          "wikidata": "Q146935",
-          "wikipedia": "en:Cedrus deodara"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.7486146,
           48.091337
         ]
@@ -19482,71 +19481,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.6381007,
-          45.0759551
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 959223545,
-        "osm_url": "https://www.openstreetmap.org/node/959223545",
-        "obs_ids": "113439009",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=113439009",
-        "tags": {
-          "circumference": "6.65",
-          "denotation": "natural_monument",
-          "description:it": "a) età e/o dimensioni",
-          "ele": "250",
-          "genus": "Platanus",
-          "height": "28.0",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "protected": "yes",
-          "ref:masaf": "001/L219/TO/01",
-          "source": "mipaaf D.M. N.5450 del 19/12/2017",
-          "species": "Platanus × hispanica",
-          "species:it": "Platano comune",
-          "species:wikidata": "Q161374",
-          "wikidata": "Q55742387",
-          "wikipedia": "it:Platano della Tesoriera"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.4702691,
-          45.0957444
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 1371629175,
-        "osm_url": "https://www.openstreetmap.org/node/1371629175",
-        "obs_ids": "111122855",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=111122855",
-        "tags": {
-          "check_date": "2022-05-03",
-          "circumference": "4.40 m",
-          "denotation": "natural_monument",
-          "diameter_crown": "30 - 33 m",
-          "genus": "Quercus",
-          "genus:de": "Eiche",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "species": "Quercus pubescens",
-          "species:de": "Flaumeiche"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -81.8819835,
           26.6336279
         ]
@@ -19585,6 +19519,34 @@
           "leaf_type": "broadleaved",
           "name": "Gog and Magog - Ancient Oaks",
           "natural": "tree"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.991163,
+          24.6959233
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 3205794908,
+        "osm_url": "https://www.openstreetmap.org/node/3205794908",
+        "obs_ids": "114153526;114153529;124483714",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=114153526,114153529,124483714",
+        "tags": {
+          "denotation": "natural_monument",
+          "leaf_type": "broadleaved",
+          "name": "Bodhi Tree",
+          "natural": "tree",
+          "ref:inaturalist.org": "114153526;114153529;124483714",
+          "species": "Ficus religiosa",
+          "species:wikidata": "Q3071706",
+          "wikidata": "Q321437",
+          "wikipedia": "en:Bodhi tree"
         }
       }
     },
@@ -19775,6 +19737,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          79.8546046,
+          29.6372496
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 13141155285,
+        "osm_url": "https://www.openstreetmap.org/node/13141155285",
+        "obs_ids": "36873697;114153554;125763368",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=36873697,114153554,125763368",
+        "tags": {
+          "age": "mature",
+          "circumference": "8.30",
+          "denotation": "garden",
+          "diameter": "2641",
+          "genus": "Cedrus",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "needleleaved",
+          "monument": "tree",
+          "natural": "tree",
+          "object:city": "Jageshwar",
+          "panoramax": "68225d29-6bb8-4031-904a-1b2333837cf5",
+          "species": "Cedrus deodara",
+          "species:es": "Cedro de la India",
+          "start_date": "1125",
+          "wikidata": "Q146935",
+          "wikipedia": "en:Cedrus deodara"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.6446008,
           46.7842711
         ]
@@ -19804,6 +19801,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.6381007,
+          45.0759551
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 959223545,
+        "osm_url": "https://www.openstreetmap.org/node/959223545",
+        "obs_ids": "113439009",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=113439009",
+        "tags": {
+          "circumference": "6.65",
+          "denotation": "natural_monument",
+          "description:it": "a) età e/o dimensioni",
+          "ele": "250",
+          "genus": "Platanus",
+          "height": "28.0",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "protected": "yes",
+          "ref:masaf": "001/L219/TO/01",
+          "source": "mipaaf D.M. N.5450 del 19/12/2017",
+          "species": "Platanus × hispanica",
+          "species:it": "Platano comune",
+          "species:wikidata": "Q161374",
+          "wikidata": "Q55742387",
+          "wikipedia": "it:Platano della Tesoriera"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           73.3805042,
           54.9698619
         ]
@@ -19824,6 +19857,35 @@
           "species": "Salix alba",
           "species:wikidata": "Q156918",
           "species:wikipedia": "ru:Ива белая"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4702691,
+          45.0957444
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 1371629175,
+        "osm_url": "https://www.openstreetmap.org/node/1371629175",
+        "obs_ids": "111122855",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=111122855",
+        "tags": {
+          "check_date": "2022-05-03",
+          "circumference": "4.40 m",
+          "denotation": "natural_monument",
+          "diameter_crown": "30 - 33 m",
+          "genus": "Quercus",
+          "genus:de": "Eiche",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "species": "Quercus pubescens",
+          "species:de": "Flaumeiche"
         }
       }
     },
@@ -19943,33 +20005,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.0203937,
-          48.6789814
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 11460965392,
-        "osm_url": "https://www.openstreetmap.org/node/11460965392",
-        "obs_ids": "104020288;104306521;106638425",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=104020288,104306521,106638425",
-        "tags": {
-          "denotation": "landmark",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "104020288;104306521;106638425",
-          "species": "Fraxinus excelsior",
-          "species:wikidata": "Q156907",
-          "species:wikipedia": "fr:Frêne élevé"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           7.6725937,
           43.7795461
         ]
@@ -20003,29 +20038,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.3310083,
-          28.7186578
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 13375808054,
-        "osm_url": "https://www.openstreetmap.org/node/13375808054",
-        "obs_ids": "106155271",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=106155271",
-        "tags": {
-          "circumference": "3.44 m",
-          "denotation": "natural_monument",
-          "name": "The Senator",
-          "natural": "tree_stump"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           2.6000269,
           48.8551198
         ]
@@ -20041,37 +20053,6 @@
           "ref:inaturalist.org": "107774986",
           "species": "Taxus baccata",
           "start_date": "1875"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.1123197,
-          48.06565
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 2346388680,
-        "osm_url": "https://www.openstreetmap.org/node/2346388680",
-        "obs_ids": "91313709",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=91313709",
-        "tags": {
-          "denotation": "natural_monument",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "name": "Chêne des Hindrés",
-          "natural": "tree",
-          "ref:inaturalist.org": "91313709",
-          "species": "Quercus petraea",
-          "species:fr": "Chêne sessile",
-          "species:wikidata": "Q158608",
-          "species:wikipedia": "fr:Quercus petraea",
-          "tourism": "attraction",
-          "wikidata": "Q119941772"
         }
       }
     },
@@ -20264,6 +20245,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -81.3310083,
+          28.7186578
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 13375808054,
+        "osm_url": "https://www.openstreetmap.org/node/13375808054",
+        "obs_ids": "106155271",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=106155271",
+        "tags": {
+          "circumference": "3.44 m",
+          "denotation": "natural_monument",
+          "name": "The Senator",
+          "natural": "tree_stump"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -79.9526362,
           40.4501991
         ]
@@ -20321,6 +20325,37 @@
           "natural": "tree",
           "ref:inaturalist.org": "100533528",
           "species": "Ginkgo biloba"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1123197,
+          48.06565
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 2346388680,
+        "osm_url": "https://www.openstreetmap.org/node/2346388680",
+        "obs_ids": "91313709",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=91313709",
+        "tags": {
+          "denotation": "natural_monument",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "name": "Chêne des Hindrés",
+          "natural": "tree",
+          "ref:inaturalist.org": "91313709",
+          "species": "Quercus petraea",
+          "species:fr": "Chêne sessile",
+          "species:wikidata": "Q158608",
+          "species:wikipedia": "fr:Quercus petraea",
+          "tourism": "attraction",
+          "wikidata": "Q119941772"
         }
       }
     },
@@ -20505,39 +20540,6 @@
           "species:fr": "Mélèze d'Europe",
           "species:wikidata": "Q146048",
           "species:wikipedia": "fr:Larix decidua"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.1122323,
-          48.818139
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 7107780601,
-        "osm_url": "https://www.openstreetmap.org/node/7107780601",
-        "obs_ids": "78330573",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=78330573",
-        "tags": {
-          "circumference": "7",
-          "denotation": "natural_monument",
-          "genus": "Platanus",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "name": "Pied d'éléphant",
-          "name:ru": "Слоновий платан",
-          "natural": "tree",
-          "ref:inaturalist.org": "78330573",
-          "species": "Platanus × hispanica",
-          "species:fr": "Platane à feuilles d'érable",
-          "species:ru": "Платан клёнолистый",
-          "species:wikidata": "Q161374",
-          "start_date": "1798"
         }
       }
     },
@@ -20791,30 +20793,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.1477717,
-          32.0660994
+          2.1122323,
+          48.818139
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 6537550983,
-        "osm_url": "https://www.openstreetmap.org/node/6537550983",
-        "obs_ids": "69232574",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=69232574",
+        "osm_id": 7107780601,
+        "osm_url": "https://www.openstreetmap.org/node/7107780601",
+        "obs_ids": "78330573",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=78330573",
         "tags": {
-          "alt_name": "شجرالمبارکہ",
-          "alt_name:en": "The Blessed Tree;Tree of Al Buqayawiyya",
+          "circumference": "7",
+          "denotation": "natural_monument",
+          "genus": "Platanus",
+          "leaf_cycle": "deciduous",
           "leaf_type": "broadleaved",
-          "name": "شجرة البقيعاوية",
-          "name:ar": "شجرة البقيعاوية",
-          "name:en": "Sahabi Tree",
+          "name": "Pied d'éléphant",
+          "name:ru": "Слоновий платан",
           "natural": "tree",
-          "species": "Pistacia atlantica",
-          "species:wikidata": "Q1788810",
-          "species:wikipedia": "it:Pistacia atlantica",
-          "wikidata": "Q16122690",
-          "wikimedia_commons": "File:Sahabi Tree, Safawi.jpg",
-          "wikipedia": "en:Sahabi Tree"
+          "ref:inaturalist.org": "78330573",
+          "species": "Platanus × hispanica",
+          "species:fr": "Platane à feuilles d'érable",
+          "species:ru": "Платан клёнолистый",
+          "species:wikidata": "Q161374",
+          "start_date": "1798"
         }
       }
     },
@@ -20934,35 +20937,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.9753107,
-          47.5307038
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 4571674287,
-        "osm_url": "https://www.openstreetmap.org/node/4571674287",
-        "obs_ids": "54034826",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=54034826",
-        "tags": {
-          "circumference": "6.5",
-          "denotation": "natural_monument",
-          "genus": "Tilia",
-          "genus:fr": "Tilleul",
-          "genus:wikidata": "Q127849",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "ref:inaturalist.org": "54034826",
-          "source": "https://www.grandvillars.fr/vivre-grandvillars/cadre-de-vie/environnement/"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -8.0809406,
           39.473214
         ]
@@ -21006,6 +20980,38 @@
           "wikimedia_commons": "Category:Oliveira do Mouchão",
           "wikipedia": "pt:Oliveira do Mouchão",
           "wikipedia:en": "en:Olive Tree of Mouchão"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.1477717,
+          32.0660994
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 6537550983,
+        "osm_url": "https://www.openstreetmap.org/node/6537550983",
+        "obs_ids": "69232574",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=69232574",
+        "tags": {
+          "alt_name": "شجرالمبارکہ",
+          "alt_name:en": "The Blessed Tree;Tree of Al Buqayawiyya",
+          "leaf_type": "broadleaved",
+          "name": "شجرة البقيعاوية",
+          "name:ar": "شجرة البقيعاوية",
+          "name:en": "Sahabi Tree",
+          "natural": "tree",
+          "species": "Pistacia atlantica",
+          "species:wikidata": "Q1788810",
+          "species:wikipedia": "it:Pistacia atlantica",
+          "wikidata": "Q16122690",
+          "wikimedia_commons": "File:Sahabi Tree, Safawi.jpg",
+          "wikipedia": "en:Sahabi Tree"
         }
       }
     },
@@ -21107,7 +21113,7 @@
         "tags": {
           "denotation": "natural_monument",
           "genus": "Quercus",
-          "leaf_cycle": "deciduous",
+          "leaf_cycle": "evergreen",
           "leaf_type": "broadleaved",
           "name": "بلوطة إبراهيم",
           "name:ar": "بلوطة إبراهيم",
@@ -21117,6 +21123,7 @@
           "natural": "tree",
           "ref:inaturalist.org": "65033779",
           "species": "Quercus coccifera",
+          "species:wikidata": "Q158178",
           "wikidata": "Q2473173"
         }
       }
@@ -21324,36 +21331,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          46.9487212,
-          39.6967574
+          6.9753107,
+          47.5307038
         ]
       },
       "properties": {
         "osm_element": "node",
-        "osm_id": 3563972747,
-        "osm_url": "https://www.openstreetmap.org/node/3563972747",
-        "obs_ids": "31499474;39218810",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=31499474,39218810",
+        "osm_id": 4571674287,
+        "osm_url": "https://www.openstreetmap.org/node/4571674287",
+        "obs_ids": "54034826",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=54034826",
         "tags": {
+          "circumference": "6.5",
           "denotation": "natural_monument",
-          "description": "2000 years old platan tree",
-          "diameter": "27",
-          "height": "53",
+          "genus": "Tilia",
+          "genus:fr": "Tilleul",
+          "genus:wikidata": "Q127849",
+          "leaf_cycle": "deciduous",
           "leaf_type": "broadleaved",
-          "monument": "yes",
-          "name": "Çinar müqəddəs yer",
-          "name:en": "Chinar Sacred Site",
-          "name:hy": "Տնջրի",
-          "name:ru": "Святыня Чинар",
           "natural": "tree",
-          "species": "Platanus orientalis",
-          "species:en": "Oriental plane",
-          "species:pl": "Platan wschodni",
-          "tourism": "attraction",
-          "website": "https://president.az/en/articles/view/62616",
-          "wikidata": "Q2073129",
-          "wikimedia_commons": "Category:Tnjri",
-          "wikipedia": "az:Çinar ağacı"
+          "ref:inaturalist.org": "54034826",
+          "source": "https://www.grandvillars.fr/vivre-grandvillars/cadre-de-vie/environnement/"
         }
       }
     },
@@ -21559,6 +21557,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          46.9487212,
+          39.6967574
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 3563972747,
+        "osm_url": "https://www.openstreetmap.org/node/3563972747",
+        "obs_ids": "31499474;39218810",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=31499474,39218810",
+        "tags": {
+          "denotation": "natural_monument",
+          "description": "2000 years old platan tree",
+          "diameter": "27",
+          "height": "53",
+          "leaf_type": "broadleaved",
+          "monument": "yes",
+          "name": "Çinar müqəddəs yer",
+          "name:en": "Chinar Sacred Site",
+          "name:hy": "Տնջրի",
+          "name:ru": "Святыня Чинар",
+          "natural": "tree",
+          "species": "Platanus orientalis",
+          "species:en": "Oriental plane",
+          "species:pl": "Platan wschodni",
+          "tourism": "attraction",
+          "website": "https://president.az/en/articles/view/62616",
+          "wikidata": "Q2073129",
+          "wikimedia_commons": "Category:Tnjri",
+          "wikipedia": "az:Çinar ağacı"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.4299481,
           52.9663234
         ]
@@ -21670,46 +21706,6 @@
           "ref:inaturalist.org": "33194565",
           "taxon": "Taxus baccata",
           "taxon:ru": "Тис ягодный или европейский"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -70.9016856,
-          -35.1398485
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 12638684435,
-        "osm_url": "https://www.openstreetmap.org/node/12638684435",
-        "obs_ids": "20215272",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=20215272",
-        "tags": {
-          "age": "mature",
-          "altitude": "810",
-          "denotation": "natural_monument",
-          "description": "Área de copa:206,7 m² Perímetro_copa: 51,2 m",
-          "diameter_crown": "16.5",
-          "genus": "Citronella",
-          "height": "15",
-          "leaf_cycle": "evergreen",
-          "leaf_type": "broadleaved",
-          "monument": "tree",
-          "natural": "tree",
-          "object:city": "Monte Ocuro",
-          "panoramax": "e97da9cd-1d2e-482e-8a06-2f3084477bdd",
-          "ref:inaturalist.org": "20215272",
-          "species": "Citronella mucronata",
-          "species:es": "Naranjillo",
-          "species:mp": "Huillipatagua",
-          "species:wikidata": "Q3284219",
-          "website": "https://www.facebook.com/photo/?fbid=9413238802048135&set=pcb.9005725682883696",
-          "wikidata": "Q3284219",
-          "wikipedia": "es:Citronella mucronata"
         }
       }
     },
@@ -21953,38 +21949,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -16.2552669,
-          15.9062086
-        ]
-      },
-      "properties": {
-        "osm_element": "node",
-        "osm_id": 11043752460,
-        "osm_url": "https://www.openstreetmap.org/node/11043752460",
-        "obs_ids": "4757071",
-        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=4757071",
-        "tags": {
-          "denotation": "landmark",
-          "genus": "Adansonia",
-          "leaf_cycle": "deciduous",
-          "leaf_type": "broadleaved",
-          "natural": "tree",
-          "object:city": "Mpal",
-          "object:street": "Route de Saint-Louis",
-          "ref:inaturalist.org": "4757071",
-          "species": "Adansonia digitata",
-          "species:es": "Baobab",
-          "species:fr": "Baobab Africain",
-          "species:wikidata": "Q158742",
-          "species:wikipedia": "fr:Baobab africain"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -78.9723924,
           38.3832855
         ]
@@ -22002,6 +21966,46 @@
           "leaf_type": "broadleaved",
           "name": "Old Oak Tree",
           "natural": "tree"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.9016856,
+          -35.1398485
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 12638684435,
+        "osm_url": "https://www.openstreetmap.org/node/12638684435",
+        "obs_ids": "20215272",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=20215272",
+        "tags": {
+          "age": "mature",
+          "altitude": "810",
+          "denotation": "natural_monument",
+          "description": "Área de copa:206,7 m² Perímetro_copa: 51,2 m",
+          "diameter_crown": "16.5",
+          "genus": "Citronella",
+          "height": "15",
+          "leaf_cycle": "evergreen",
+          "leaf_type": "broadleaved",
+          "monument": "tree",
+          "natural": "tree",
+          "object:city": "Monte Ocuro",
+          "panoramax": "e97da9cd-1d2e-482e-8a06-2f3084477bdd",
+          "ref:inaturalist.org": "20215272",
+          "species": "Citronella mucronata",
+          "species:es": "Naranjillo",
+          "species:mp": "Huillipatagua",
+          "species:wikidata": "Q3284219",
+          "website": "https://www.facebook.com/photo/?fbid=9413238802048135&set=pcb.9005725682883696",
+          "wikidata": "Q3284219",
+          "wikipedia": "es:Citronella mucronata"
         }
       }
     },
@@ -22059,6 +22063,38 @@
           "species": "Quercus virginiana",
           "species:wikidata": "Q1758722",
           "species:wikipedia": "fr:Quercus virginiana"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.2552669,
+          15.9062086
+        ]
+      },
+      "properties": {
+        "osm_element": "node",
+        "osm_id": 11043752460,
+        "osm_url": "https://www.openstreetmap.org/node/11043752460",
+        "obs_ids": "4757071",
+        "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=4757071",
+        "tags": {
+          "denotation": "landmark",
+          "genus": "Adansonia",
+          "leaf_cycle": "deciduous",
+          "leaf_type": "broadleaved",
+          "natural": "tree",
+          "object:city": "Mpal",
+          "object:street": "Route de Saint-Louis",
+          "ref:inaturalist.org": "4757071",
+          "species": "Adansonia digitata",
+          "species:es": "Baobab",
+          "species:fr": "Baobab Africain",
+          "species:wikidata": "Q158742",
+          "species:wikipedia": "fr:Baobab africain"
         }
       }
     }
