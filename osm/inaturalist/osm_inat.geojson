@@ -522,12 +522,15 @@
         "obs_ids": "419410320",
         "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=419410320",
         "tags": {
+          "check_date:height": "2024-04",
           "denotation": "landmark",
           "height": "29.7",
           "leaf_cycle": "evergreen",
           "leaf_type": "needleleaved",
           "natural": "tree",
-          "source:height": "IGN Lidar HD - 2024-04"
+          "source:height": "IGN LiDAR HD",
+          "species": "Pseudotsuga menziesii",
+          "species:wikidata": "Q156687"
         }
       }
     },
@@ -22827,10 +22830,10 @@
         "obs_url": "https://www.inaturalist.org/observations?verifiable=any&id=20215272",
         "tags": {
           "age": "mature",
-          "altitude": "810",
           "denotation": "natural_monument",
           "description": "Área de copa:206,7 m² Perímetro_copa: 51,2 m",
           "diameter_crown": "16.5",
+          "ele": "810",
           "genus": "Citronella",
           "height": "15",
           "leaf_cycle": "evergreen",
@@ -22844,9 +22847,8 @@
           "species:es": "Naranjillo",
           "species:mp": "Huillipatagua",
           "species:wikidata": "Q3284219",
-          "website": "https://www.facebook.com/photo/?fbid=9413238802048135&set=pcb.9005725682883696",
-          "wikidata": "Q3284219",
-          "wikipedia": "es:Citronella mucronata"
+          "species:wikipedia": "es:Citronella mucronata",
+          "website": "https://www.facebook.com/photo/?fbid=9413238802048135&set=pcb.9005725682883696"
         }
       }
     },
